@@ -13,3 +13,10 @@ final_sales_50/tasks/*/environment/docker-compose.yaml
 final_sales_50/tasks/*/environment/client/
 final_sales_50/tasks/*/environment/sidecar/Dockerfile
 final_sales_50/tasks/*/environment/sidecar/runtime/
+runs/
+.worktrees/
+# local eval reports (evidence_eval, marketing_*, blind_eval); deal-desk reports stay tracked
+reports/*
+!reports/dashboard.html
+!reports/deal-desk-*
+!reports/HANDOFF.md
