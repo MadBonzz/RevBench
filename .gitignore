@@ -20,3 +20,4 @@ reports/*
 !reports/dashboard.html
 !reports/deal-desk-*
 !reports/HANDOFF.md
+!reports/revpivot-bench.html
