@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Issue cohort-specific pilot acceptance certificates / revision 5
+
+Two duplicate probes were independently confirmed to be invalid.

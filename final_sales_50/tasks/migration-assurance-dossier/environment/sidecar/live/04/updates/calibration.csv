@@ -1,0 +1,3 @@
+probe,local_minus_utc,status
+west,72,signed
+east,19,draft

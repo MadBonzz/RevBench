@@ -1,0 +1,5 @@
+component,finding,review
+edge-cache,confirmed,approved
+billing,hypothesis,draft
+auth-gateway,cleared,approved
+reporting,confirmed,draft

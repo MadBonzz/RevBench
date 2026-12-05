@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,invoice_day,face_usd,remittance_usd,bank_status,case_status,promise_day
+04-02882,4,DRAFT, 000432,AT-0401,14,1500,0,matched,clear,65
+04-02875,01,ISSUED,BIRC / 71,QZ-0403,33,2700,1350,returned,promised,71
+04-02301,3,VOID,000431,AT-0401,43,1700,850,matched,clear,54
+04-02882,01,ISSUED,MERI / 72,AT-0401,34,1500,0,matched,clear,65
+04-02364,2,ISSUED,000434,QZ-0403,36,2600,2700,matched,clear,71
+04-02301,02,ISSUED, BIRC / 71,AT-0401,43,1700,850,matched,clear,54
+04-02364,1,ISSUED,000434,QZ-0403,36,2600,2700,matched,clear,63
+04-02546,01,ISSUED,MERI / 72,RX-0402,30,800,400,unapplied,promised,78
+04-02301,2,ISSUED,000431,AT-0401,43,1700,850,matched,clear,54
+04-02413,02,ISSUED,BIRC / 71,QZ-0403,18,3200,3300,matched,clear,66
+04-02546,2,ISSUED, 000432,RX-0402,30,800,0,unapplied,promised,78
+04-02413,01,ISSUED,BIRC / 71,QZ-0403,11,3200,3300,matched,clear,66

@@ -1,0 +1,5 @@
+id,original,alternate,coverage,starts,ends,signed,edition,feed,posted_at
+D2,hu,jo,privacy,10,15,0,0,SIGNED,2026-11-01T10:01:00Z
+D1,bi,ir,buyer,14,16,1,0,SIGNED,2026-11-01T10:00:00Z
+D1,bi,ir,buyer,14,16,1,0,SIGNED,2026-11-01T10:00:00Z
+D1,bi,ir,buyer,15,16,1,0,PREVIEW,2026-11-01T13:59:00Z

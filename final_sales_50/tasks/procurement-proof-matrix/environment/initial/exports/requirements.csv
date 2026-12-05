@@ -1,0 +1,9 @@
+clause,capability,offered_product,region,mandatory,acceptance_date
+CL-71,captions,Aurora/Plus,EU,Y,2027-03-01
+CL-72,keyboard_nav,Aurora.Classic,US,Y,2027-03-01
+CL-73,bulk_export,Aurora/Plus,EU,Y,2027-03-01
+CL-74,offline_capture,Aurora.Classic,US,N,2027-03-01
+CL-75,high_contrast,Aurora/Plus,EU,Y,2027-03-01
+CL-76,screen_reader,Aurora.Classic,US,Y,2027-03-01
+CL-77,audio_description,Aurora/Plus,EU,N,2027-03-01
+CL-78,language_switch,Aurora.Classic,US,Y,2027-03-01

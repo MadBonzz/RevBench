@@ -1,0 +1,5 @@
+From: A. Ibrahim, regional sales
+To: account shift
+Subject: Repair a channel storefront / revision 3
+
+The mapping feed corrected a lookalike premium SKU in a live listing.

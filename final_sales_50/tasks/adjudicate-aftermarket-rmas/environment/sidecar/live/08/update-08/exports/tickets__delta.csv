@@ -1,0 +1,5 @@
+id,serial,opened,buyer,evidence,edition,feed,posted_at
+CT4,SN4,250,D1,receipt,8,PREVIEW,2026-11-09T13:59:00Z
+CT4,SN4,249,D1,receipt,8,SIGNED,2026-11-09T10:00:00Z
+CT8,SN8,247,D2,receipt,8,SIGNED,2026-11-09T10:01:00Z
+CT4,SN4,249,D1,receipt,8,SIGNED,2026-11-09T10:00:00Z

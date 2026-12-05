@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Adjudicate aftermarket returns / revision 10
+
+Approve the RMA disposition file after accounting corrected the underlying unit’s sale date.

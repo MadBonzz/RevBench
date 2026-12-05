@@ -1,0 +1,11 @@
+id,stream,days,project,edition,feed,posted_at
+T2,migration,5,Oriole,0,SIGNED,2026-11-01T10:01:00Z
+T1,config,4,Oriole,0,PREVIEW,2026-11-01T13:59:00Z
+T5,config,4,Oriole,0,SIGNED,2026-11-01T10:04:00Z
+T1,config,3,Oriole,0,SIGNED,2026-11-01T10:00:00Z
+T6,training,3,Oriole,0,SIGNED,2026-11-01T10:05:00Z
+T3,training,3,Oriole,0,SIGNED,2026-11-01T10:02:00Z
+T4,migration,4,Oriole,0,PREVIEW,2026-11-01T13:59:00Z
+T5,config,4,Oriole,0,SIGNED,2026-11-01T10:04:00Z
+T4,migration,3,Oriole,0,SIGNED,2026-11-01T10:03:00Z
+T1,config,3,Oriole,0,SIGNED,2026-11-01T10:00:00Z

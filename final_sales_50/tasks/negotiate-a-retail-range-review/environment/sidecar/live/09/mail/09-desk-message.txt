@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Negotiate a retail range review / revision 9
+
+A display has temporarily been removed; flag unfulfillable ranges.

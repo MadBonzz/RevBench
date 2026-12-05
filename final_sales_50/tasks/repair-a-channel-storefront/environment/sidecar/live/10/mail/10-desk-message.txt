@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Repair a channel storefront / revision 10
+
+Issue only the remaining changes after the latest storefront sync.

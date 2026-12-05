@@ -1,0 +1,5 @@
+From: J. Evans, account operations
+To: account shift
+Subject: Repair an outreach suppression queue / revision 8
+
+A rep transfer closed one account to outreach pending onboarding.

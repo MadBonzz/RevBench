@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,licensed_seats,weekly_users,requests_30d,support_tickets,period,signal_source
+01-02749,1,ISSUED, 000131,RX-0102,7,8,2,1,previous,product
+01-02462,02,ISSUED,MERI / 72,QZ-0103,3,21,7,3,current,crm_estimate
+01-02763,2,ISSUED,000133,QZ-0103,16,9,7,2,current,crm_estimate
+01-02847,01,ISSUED,CEDA / 73,AT-0101,15,14,8,0,current,crm_estimate
+01-02742,1,ISSUED,000132,AT-0101,14,19,2,2,current,product
+01-02742,01,ISSUED, MERI / 72,AT-0101,14,19,2,2,current,product
+01-02854,4,DRAFT,000134,RX-0102,19,10,5,3,current,crm_estimate
+01-02462,03,ISSUED,MERI / 72,QZ-0103,3,21,2,3,current,crm_estimate
+01-02742,2,VOID,000132,AT-0101,14,19,2,2,current,product
+01-02763,01,ISSUED,CEDA / 73,QZ-0103,16,18,7,2,current,crm_estimate
+01-02854,1,ISSUED, 000134,RX-0102,19,10,5,2,current,crm_estimate
+01-02749,02,ISSUED,BIRC / 71,RX-0102,7,8,2,0,previous,product

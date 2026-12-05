@@ -1,0 +1,433 @@
+record,revision,client,arm,viewers,finished,batch,traffic
+213,2,Android.phone,old,1000,204,production-0,production
+351,2,Web / Main,new,1000,249,production-2,production
+264,2,iPad beta,new,1000,215,production-3,production
+250,2,IPAD BETA,new,1000,207,production-1,production
+332,1,Web / Main,new,1000,301,production-3,production
+90352,1,Web / Main,new,1000,900,qa,test
+174,2,Android.phone,new,1000,218,production-1,production
+371,2,Web / Main,old,1000,252,production-2,production
+90137,1,iPhone v2,old,1000,900,qa,test
+222,2,Android.phone,old,1000,202,production-1,production
+310,2,iPad beta,old,1000,179,production-1,production
+327,2,WEB / MAIN,new,1000,241,production-2,production
+187,2,Android.phone,new,1000,224,production-2,production
+293,2,iPad beta,old,1000,175,production-0,production
+386,2,Web / Main,old,1000,252,production-1,production
+355,2,Web / Main,old,1000,250,production-2,production
+107,2,iPhone v2,new,1000,218,production-2,production
+140,1,iPhone v2,old,1000,262,production-3,production
+152,2,IPHONE V2,old,1000,196,production-3,production
+90172,1,iPhone v2,old,1000,900,qa,test
+334,2,Web / Main,new,1000,245,production-1,production
+229,2,ANDROID.PHONE,old,1000,196,production-0,production
+373,2,WEB / MAIN,old,1000,246,production-0,production
+363,2,WEB / MAIN,old,1000,246,production-2,production
+388,2,WEB / MAIN,old,1000,246,production-3,production
+171,2,iPhone v2,old,1000,204,production-2,production
+203,1,Android.phone,new,1000,276,production-2,production
+226,2,Android.phone,old,1000,200,production-1,production
+347,2,WEB / MAIN,new,1000,241,production-2,production
+233,1,Android.phone,old,1000,264,production-0,production
+353,1,Web / Main,old,1000,306,production-0,production
+380,1,Web / Main,old,1000,310,production-3,production
+137,2,IPHONE V2,old,1000,196,production-0,production
+344,1,Web / Main,new,1000,305,production-3,production
+223,2,Android.phone,old,1000,204,production-2,production
+230,2,Android.phone,old,1000,198,production-1,production
+166,2,iPhone v2,old,1000,204,production-1,production
+122,2,iPhone v2,new,1000,218,production-1,production
+218,2,Android.phone,old,1000,204,production-1,production
+354,2,Web / Main,old,1000,248,production-1,production
+281,1,iPad beta,old,1000,231,production-0,production
+224,1,Android.phone,old,1000,256,production-3,production
+292,2,iPad beta,old,1000,173,production-3,production
+161,1,iPhone v2,old,1000,264,production-0,production
+320,2,Web / Main,new,1000,247,production-3,production
+132,2,iPhone v2,new,1000,218,production-3,production
+140,2,iPhone v2,old,1000,202,production-3,production
+362,2,Web / Main,old,1000,254,production-1,production
+90208,1,Android.phone,new,1000,900,qa,test
+313,2,iPad beta,old,1000,175,production-0,production
+119,2,iPhone v2,new,1000,222,production-2,production
+280,2,IPAD BETA,new,1000,207,production-3,production
+105,2,iPhone v2,new,1000,224,production-0,production
+241,2,Android.phone,old,1000,200,production-0,production
+296,2,IPAD BETA,old,1000,171,production-3,production
+326,1,Web / Main,new,1000,309,production-1,production
+256,2,iPad beta,new,1000,209,production-3,production
+258,2,iPad beta,new,1000,213,production-1,production
+209,2,ANDROID.PHONE,old,1000,196,production-0,production
+188,2,ANDROID.PHONE,new,1000,216,production-3,production
+276,2,iPad beta,new,1000,209,production-3,production
+371,1,Web / Main,old,1000,312,production-2,production
+146,1,iPhone v2,old,1000,264,production-1,production
+308,2,iPad beta,old,1000,175,production-3,production
+300,2,iPad beta,old,1000,179,production-3,production
+186,2,Android.phone,new,1000,222,production-1,production
+252,2,iPad beta,new,1000,211,production-3,production
+135,2,iPhone v2,new,1000,224,production-2,production
+249,2,iPad beta,new,1000,215,production-0,production
+144,2,iPhone v2,old,1000,200,production-3,production
+197,2,Android.phone,new,1000,254,shadow-Q,production
+236,2,Android.phone,old,1000,200,production-3,production
+287,1,iPad beta,old,1000,233,production-2,production
+90194,1,Android.phone,new,1000,900,qa,test
+257,2,iPad beta,new,1000,211,production-0,production
+335,1,Web / Main,new,1000,307,production-2,production
+121,2,IPHONE V2,new,1000,216,production-0,production
+378,2,WEB / MAIN,old,1000,246,production-1,production
+236,1,Android.phone,old,1000,260,production-3,production
+179,2,Android.phone,new,1000,218,production-2,production
+364,2,Web / Main,old,1000,248,production-3,production
+234,2,ANDROID.PHONE,old,1000,196,production-1,production
+128,1,iPhone v2,new,1000,280,production-3,production
+227,1,Android.phone,old,1000,262,production-2,production
+193,2,ANDROID.PHONE,new,1000,246,shadow-Q,production
+143,2,iPhone v2,old,1000,198,production-2,production
+112,2,iPhone v2,new,1000,218,production-3,production
+192,2,Android.phone,new,1000,224,production-3,production
+176,1,Android.phone,new,1000,282,production-3,production
+137,1,iPhone v2,old,1000,256,production-0,production
+90288,1,iPad beta,old,1000,900,qa,test
+111,2,IPHONE V2,new,1000,216,production-2,production
+185,2,Android.phone,new,1000,250,shadow-Q,production
+211,2,Android.phone,old,1000,200,production-2,production
+375,2,Web / Main,old,1000,250,production-2,production
+359,2,Web / Main,old,1000,248,production-2,production
+274,2,iPad beta,new,1000,215,production-1,production
+90108,1,iPhone v2,new,1000,900,qa,test
+377,2,Web / Main,old,1000,254,production-0,production
+362,1,Web / Main,old,1000,314,production-1,production
+278,1,iPad beta,new,1000,273,production-1,production
+253,2,iPad beta,new,1000,213,production-0,production
+269,2,iPad beta,new,1000,215,production-0,production
+133,2,iPhone v2,new,1000,220,production-0,production
+167,2,IPHONE V2,old,1000,196,production-2,production
+242,1,Android.phone,old,1000,262,production-1,production
+114,2,iPhone v2,new,1000,222,production-1,production
+126,2,IPHONE V2,new,1000,216,production-1,production
+239,1,Android.phone,old,1000,256,production-2,production
+338,1,Web / Main,new,1000,303,production-1,production
+90158,1,iPhone v2,old,1000,900,qa,test
+309,2,iPad beta,old,1000,177,production-0,production
+163,2,iPhone v2,old,1000,198,production-2,production
+268,2,iPad beta,new,1000,213,production-3,production
+146,2,iPhone v2,old,1000,204,production-1,production
+281,2,IPAD BETA,old,1000,171,production-0,production
+125,2,iPhone v2,new,1000,224,production-0,production
+206,1,Android.phone,new,1000,282,production-1,production
+90345,1,Web / Main,new,1000,900,qa,test
+267,2,iPad beta,new,1000,211,production-2,production
+289,2,iPad beta,old,1000,177,production-0,production
+153,2,iPhone v2,old,1000,198,production-0,production
+190,2,Android.phone,new,1000,220,production-1,production
+180,2,Android.phone,new,1000,220,production-3,production
+340,2,Web / Main,new,1000,247,production-3,production
+329,1,Web / Main,new,1000,305,production-0,production
+273,2,iPad beta,new,1000,213,production-0,production
+288,2,iPad beta,old,1000,175,production-3,production
+159,2,iPhone v2,old,1000,200,production-2,production
+90295,1,iPad beta,old,1000,900,qa,test
+212,2,Android.phone,old,1000,202,production-3,production
+125,1,iPhone v2,new,1000,284,production-0,production
+188,1,Android.phone,new,1000,276,production-3,production
+282,2,iPad beta,old,1000,173,production-1,production
+136,2,IPHONE V2,new,1000,216,production-3,production
+299,2,iPad beta,old,1000,177,production-2,production
+285,2,iPad beta,old,1000,179,production-0,production
+103,2,iPhone v2,new,1000,220,production-2,production
+239,2,ANDROID.PHONE,old,1000,196,production-2,production
+269,1,iPad beta,new,1000,275,production-0,production
+333,2,Web / Main,new,1000,243,production-0,production
+230,1,Android.phone,old,1000,258,production-1,production
+147,2,IPHONE V2,old,1000,196,production-2,production
+350,1,Web / Main,new,1000,307,production-1,production
+261,2,iPad beta,new,1000,209,production-0,production
+238,2,Android.phone,old,1000,204,production-1,production
+317,1,Web / Main,new,1000,301,production-0,production
+176,2,Android.phone,new,1000,222,production-3,production
+134,1,iPhone v2,new,1000,282,production-1,production
+178,2,ANDROID.PHONE,new,1000,216,production-1,production
+254,2,iPad beta,new,1000,215,production-1,production
+168,2,iPhone v2,old,1000,198,production-3,production
+307,2,iPad beta,old,1000,173,production-2,production
+290,1,iPad beta,old,1000,239,production-1,production
+312,2,iPad beta,old,1000,173,production-3,production
+332,2,WEB / MAIN,new,1000,241,production-3,production
+116,2,IPHONE V2,new,1000,216,production-3,production
+338,2,Web / Main,new,1000,243,production-1,production
+214,2,ANDROID.PHONE,old,1000,196,production-1,production
+291,2,IPAD BETA,old,1000,171,production-2,production
+342,2,WEB / MAIN,new,1000,241,production-1,production
+215,2,Android.phone,old,1000,198,production-2,production
+220,2,Android.phone,old,1000,198,production-3,production
+110,2,iPhone v2,new,1000,224,production-1,production
+272,2,iPad beta,new,1000,211,production-3,production
+325,2,Web / Main,new,1000,247,production-0,production
+101,1,iPhone v2,new,1000,276,production-0,production
+189,2,Android.phone,new,1000,248,shadow-Q,production
+138,2,iPhone v2,old,1000,198,production-1,production
+90144,1,iPhone v2,old,1000,900,qa,test
+248,2,iPad beta,new,1000,213,production-3,production
+233,2,Android.phone,old,1000,204,production-0,production
+311,1,iPad beta,old,1000,231,production-2,production
+90136,1,iPhone v2,new,1000,900,qa,test
+293,1,iPad beta,old,1000,235,production-0,production
+317,2,WEB / MAIN,new,1000,241,production-0,production
+199,2,Android.phone,new,1000,218,production-2,production
+113,1,iPhone v2,new,1000,280,production-0,production
+120,2,iPhone v2,new,1000,224,production-3,production
+357,2,Web / Main,old,1000,254,production-0,production
+383,2,WEB / MAIN,old,1000,246,production-2,production
+245,2,IPAD BETA,new,1000,207,production-0,production
+263,2,iPad beta,new,1000,213,production-2,production
+314,1,iPad beta,old,1000,237,production-1,production
+195,2,Android.phone,new,1000,220,production-2,production
+90223,1,Android.phone,old,1000,900,qa,test
+277,2,iPad beta,new,1000,211,production-0,production
+326,2,Web / Main,new,1000,249,production-1,production
+243,2,Android.phone,old,1000,204,production-2,production
+266,2,iPad beta,new,1000,209,production-1,production
+356,1,Web / Main,old,1000,312,production-3,production
+248,1,iPad beta,new,1000,273,production-3,production
+90129,1,iPhone v2,new,1000,900,qa,test
+191,1,Android.phone,new,1000,282,production-2,production
+255,2,IPAD BETA,new,1000,207,production-2,production
+102,2,iPhone v2,new,1000,218,production-1,production
+108,2,iPhone v2,new,1000,220,production-3,production
+90173,1,Android.phone,new,1000,900,qa,test
+368,1,Web / Main,old,1000,306,production-3,production
+231,2,Android.phone,old,1000,200,production-2,production
+308,1,iPad beta,old,1000,235,production-3,production
+349,2,Web / Main,new,1000,245,production-0,production
+173,2,ANDROID.PHONE,new,1000,246,shadow-Q,production
+181,2,Android.phone,new,1000,252,shadow-Q,production
+341,1,Web / Main,new,1000,309,production-0,production
+290,2,iPad beta,old,1000,179,production-1,production
+368,2,WEB / MAIN,old,1000,246,production-3,production
+284,1,iPad beta,old,1000,237,production-3,production
+219,2,ANDROID.PHONE,old,1000,196,production-2,production
+106,2,IPHONE V2,new,1000,216,production-1,production
+216,2,Android.phone,old,1000,200,production-3,production
+156,2,iPhone v2,old,1000,204,production-3,production
+254,1,iPad beta,new,1000,275,production-1,production
+123,2,iPhone v2,new,1000,220,production-2,production
+305,2,iPad beta,old,1000,179,production-0,production
+157,2,IPHONE V2,old,1000,196,production-0,production
+311,2,IPAD BETA,old,1000,171,production-2,production
+169,2,iPhone v2,old,1000,200,production-0,production
+141,2,iPhone v2,old,1000,204,production-0,production
+218,1,Android.phone,old,1000,264,production-1,production
+149,1,iPhone v2,old,1000,260,production-0,production
+305,1,iPad beta,old,1000,239,production-0,production
+139,2,iPhone v2,old,1000,200,production-2,production
+90259,1,iPad beta,new,1000,900,qa,test
+160,2,iPhone v2,old,1000,202,production-3,production
+383,1,Web / Main,old,1000,306,production-2,production
+360,2,Web / Main,old,1000,250,production-3,production
+299,1,iPad beta,old,1000,237,production-2,production
+154,2,iPhone v2,old,1000,200,production-1,production
+209,1,Android.phone,old,1000,256,production-0,production
+90367,1,Web / Main,old,1000,900,qa,test
+164,2,iPhone v2,old,1000,200,production-3,production
+346,2,Web / Main,new,1000,249,production-1,production
+237,2,Android.phone,old,1000,202,production-0,production
+207,2,Android.phone,new,1000,224,production-2,production
+90280,1,iPad beta,new,1000,900,qa,test
+296,1,iPad beta,old,1000,231,production-3,production
+345,2,Web / Main,new,1000,247,production-0,production
+124,2,iPhone v2,new,1000,222,production-3,production
+302,2,iPad beta,old,1000,173,production-1,production
+170,1,iPhone v2,old,1000,262,production-1,production
+335,2,Web / Main,new,1000,247,production-2,production
+104,1,iPhone v2,new,1000,282,production-3,production
+271,2,iPad beta,new,1000,209,production-2,production
+90302,1,iPad beta,old,1000,900,qa,test
+382,2,Web / Main,old,1000,254,production-1,production
+130,2,iPhone v2,new,1000,224,production-1,production
+376,2,Web / Main,old,1000,252,production-3,production
+225,2,Android.phone,old,1000,198,production-0,production
+149,2,iPhone v2,old,1000,200,production-0,production
+272,1,iPad beta,new,1000,271,production-3,production
+90374,1,Web / Main,old,1000,900,qa,test
+275,1,iPad beta,new,1000,267,production-2,production
+314,2,iPad beta,old,1000,177,production-1,production
+380,2,Web / Main,old,1000,250,production-3,production
+90230,1,Android.phone,old,1000,900,qa,test
+244,2,ANDROID.PHONE,old,1000,196,production-3,production
+90151,1,iPhone v2,old,1000,900,qa,test
+381,2,Web / Main,old,1000,252,production-0,production
+143,1,iPhone v2,old,1000,258,production-2,production
+191,2,Android.phone,new,1000,222,production-2,production
+260,1,iPad beta,new,1000,267,production-3,production
+284,2,iPad beta,old,1000,177,production-3,production
+240,2,Android.phone,old,1000,198,production-3,production
+151,2,iPhone v2,old,1000,204,production-2,production
+116,1,iPhone v2,new,1000,276,production-3,production
+90381,1,Web / Main,old,1000,900,qa,test
+152,1,iPhone v2,old,1000,256,production-3,production
+200,2,Android.phone,new,1000,220,production-3,production
+259,2,iPad beta,new,1000,215,production-2,production
+337,2,WEB / MAIN,new,1000,241,production-0,production
+331,2,Web / Main,new,1000,249,production-2,production
+90324,1,Web / Main,new,1000,900,qa,test
+90115,1,iPhone v2,new,1000,900,qa,test
+315,2,iPad beta,old,1000,179,production-2,production
+90281,1,iPad beta,old,1000,900,qa,test
+270,2,IPAD BETA,new,1000,207,production-1,production
+203,2,ANDROID.PHONE,new,1000,216,production-2,production
+246,2,iPad beta,new,1000,209,production-1,production
+115,2,iPhone v2,new,1000,224,production-2,production
+227,2,Android.phone,old,1000,202,production-2,production
+212,1,Android.phone,old,1000,262,production-3,production
+297,2,iPad beta,old,1000,173,production-0,production
+118,2,iPhone v2,new,1000,220,production-1,production
+167,1,iPhone v2,old,1000,256,production-2,production
+177,2,Android.phone,new,1000,254,shadow-Q,production
+90187,1,Android.phone,new,1000,900,qa,test
+339,2,Web / Main,new,1000,245,production-2,production
+320,1,Web / Main,new,1000,307,production-3,production
+185,1,Android.phone,new,1000,310,shadow-Q,production
+365,2,Web / Main,old,1000,250,production-0,production
+170,2,iPhone v2,old,1000,202,production-1,production
+266,1,iPad beta,new,1000,269,production-1,production
+358,2,WEB / MAIN,old,1000,246,production-1,production
+173,1,Android.phone,new,1000,306,shadow-Q,production
+329,2,Web / Main,new,1000,245,production-0,production
+221,1,Android.phone,old,1000,260,production-0,production
+369,2,Web / Main,old,1000,248,production-0,production
+204,2,Android.phone,new,1000,218,production-3,production
+316,2,IPAD BETA,old,1000,171,production-3,production
+172,2,IPHONE V2,old,1000,196,production-3,production
+302,1,iPad beta,old,1000,233,production-1,production
+165,2,iPhone v2,old,1000,202,production-0,production
+235,2,Android.phone,old,1000,198,production-2,production
+119,1,iPhone v2,new,1000,282,production-2,production
+194,1,Android.phone,new,1000,278,production-1,production
+287,2,iPad beta,old,1000,173,production-2,production
+347,1,Web / Main,new,1000,301,production-2,production
+245,1,iPad beta,new,1000,267,production-0,production
+265,2,IPAD BETA,new,1000,207,production-0,production
+107,1,iPhone v2,new,1000,278,production-2,production
+90388,1,Web / Main,old,1000,900,qa,test
+128,2,iPhone v2,new,1000,220,production-3,production
+197,1,Android.phone,new,1000,314,shadow-Q,production
+353,2,WEB / MAIN,old,1000,246,production-0,production
+183,2,ANDROID.PHONE,new,1000,216,production-2,production
+90180,1,Android.phone,new,1000,900,qa,test
+215,1,Android.phone,old,1000,258,production-2,production
+90237,1,Android.phone,old,1000,900,qa,test
+90216,1,Android.phone,old,1000,900,qa,test
+145,2,iPhone v2,old,1000,202,production-0,production
+344,2,Web / Main,new,1000,245,production-3,production
+117,2,iPhone v2,new,1000,218,production-0,production
+155,2,iPhone v2,old,1000,202,production-2,production
+90360,1,Web / Main,old,1000,900,qa,test
+110,1,iPhone v2,new,1000,284,production-1,production
+260,2,IPAD BETA,new,1000,207,production-3,production
+155,1,iPhone v2,old,1000,262,production-2,production
+301,2,IPAD BETA,old,1000,171,production-0,production
+90165,1,iPhone v2,old,1000,900,qa,test
+386,1,Web / Main,old,1000,312,production-1,production
+90273,1,iPad beta,new,1000,900,qa,test
+341,2,Web / Main,new,1000,249,production-0,production
+359,1,Web / Main,old,1000,308,production-2,production
+162,2,IPHONE V2,old,1000,196,production-1,production
+283,2,iPad beta,old,1000,175,production-2,production
+194,2,Android.phone,new,1000,218,production-1,production
+200,1,Android.phone,new,1000,280,production-3,production
+321,2,Web / Main,new,1000,249,production-0,production
+158,1,iPhone v2,old,1000,258,production-1,production
+247,2,iPad beta,new,1000,211,production-2,production
+113,2,iPhone v2,new,1000,220,production-0,production
+374,2,Web / Main,old,1000,248,production-1,production
+323,1,Web / Main,new,1000,303,production-2,production
+221,2,Android.phone,old,1000,200,production-0,production
+175,2,Android.phone,new,1000,220,production-2,production
+109,2,iPhone v2,new,1000,222,production-0,production
+352,2,WEB / MAIN,new,1000,241,production-3,production
+257,1,iPad beta,new,1000,271,production-0,production
+90338,1,Web / Main,new,1000,900,qa,test
+328,2,Web / Main,new,1000,243,production-3,production
+210,2,Android.phone,old,1000,198,production-1,production
+90252,1,iPad beta,new,1000,900,qa,test
+90316,1,iPad beta,old,1000,900,qa,test
+361,2,Web / Main,old,1000,252,production-0,production
+131,1,iPhone v2,new,1000,276,production-2,production
+179,1,Android.phone,new,1000,278,production-2,production
+348,2,Web / Main,new,1000,243,production-3,production
+122,1,iPhone v2,new,1000,278,production-1,production
+182,1,Android.phone,new,1000,284,production-1,production
+205,2,Android.phone,new,1000,250,shadow-Q,production
+206,2,Android.phone,new,1000,222,production-1,production
+374,1,Web / Main,old,1000,308,production-1,production
+343,2,Web / Main,new,1000,243,production-2,production
+90317,1,Web / Main,new,1000,900,qa,test
+262,2,iPad beta,new,1000,211,production-1,production
+182,2,Android.phone,new,1000,224,production-1,production
+350,2,Web / Main,new,1000,247,production-1,production
+318,2,Web / Main,new,1000,243,production-1,production
+278,2,iPad beta,new,1000,213,production-1,production
+196,2,Android.phone,new,1000,222,production-3,production
+129,2,iPhone v2,new,1000,222,production-0,production
+90201,1,Android.phone,new,1000,900,qa,test
+90209,1,Android.phone,old,1000,900,qa,test
+298,2,iPad beta,old,1000,175,production-1,production
+242,2,Android.phone,old,1000,202,production-1,production
+201,2,Android.phone,new,1000,252,shadow-Q,production
+90122,1,iPhone v2,new,1000,900,qa,test
+279,2,iPad beta,new,1000,215,production-2,production
+303,2,iPad beta,old,1000,175,production-2,production
+90266,1,iPad beta,new,1000,900,qa,test
+324,2,Web / Main,new,1000,245,production-3,production
+304,2,iPad beta,old,1000,177,production-3,production
+366,2,Web / Main,old,1000,252,production-1,production
+90353,1,Web / Main,old,1000,900,qa,test
+148,2,iPhone v2,old,1000,198,production-3,production
+385,2,Web / Main,old,1000,250,production-0,production
+198,2,ANDROID.PHONE,new,1000,216,production-1,production
+251,1,iPad beta,new,1000,269,production-2,production
+161,2,iPhone v2,old,1000,204,production-0,production
+101,2,IPHONE V2,new,1000,216,production-0,production
+377,1,Web / Main,old,1000,314,production-0,production
+387,2,Web / Main,old,1000,254,production-2,production
+295,2,iPad beta,old,1000,179,production-2,production
+232,2,Android.phone,old,1000,202,production-3,production
+306,2,IPAD BETA,old,1000,171,production-1,production
+224,2,ANDROID.PHONE,old,1000,196,production-3,production
+323,2,Web / Main,new,1000,243,production-2,production
+202,2,Android.phone,new,1000,224,production-1,production
+90309,1,iPad beta,old,1000,900,qa,test
+217,2,Android.phone,old,1000,202,production-0,production
+322,2,WEB / MAIN,new,1000,241,production-1,production
+134,2,iPhone v2,new,1000,222,production-1,production
+379,2,Web / Main,old,1000,248,production-2,production
+90245,1,iPad beta,new,1000,900,qa,test
+319,2,Web / Main,new,1000,245,production-2,production
+228,2,Android.phone,old,1000,204,production-3,production
+90101,1,iPhone v2,new,1000,900,qa,test
+330,2,Web / Main,new,1000,247,production-1,production
+184,2,Android.phone,new,1000,218,production-3,production
+158,2,iPhone v2,old,1000,198,production-1,production
+131,2,IPHONE V2,new,1000,216,production-2,production
+208,2,ANDROID.PHONE,new,1000,216,production-3,production
+294,2,iPad beta,old,1000,177,production-1,production
+90331,1,Web / Main,new,1000,900,qa,test
+164,1,iPhone v2,old,1000,260,production-3,production
+372,2,Web / Main,old,1000,254,production-3,production
+356,2,Web / Main,old,1000,252,production-3,production
+275,2,IPAD BETA,new,1000,207,production-2,production
+150,2,iPhone v2,old,1000,202,production-1,production
+142,2,IPHONE V2,old,1000,196,production-1,production
+367,2,Web / Main,old,1000,254,production-2,production
+336,2,Web / Main,new,1000,249,production-3,production
+127,2,iPhone v2,new,1000,218,production-2,production
+90244,1,Android.phone,old,1000,900,qa,test
+365,1,Web / Main,old,1000,310,production-0,production
+251,2,iPad beta,new,1000,209,production-2,production
+286,2,IPAD BETA,old,1000,171,production-1,production
+263,1,iPad beta,new,1000,273,production-2,production
+384,2,Web / Main,old,1000,248,production-3,production
+104,2,iPhone v2,new,1000,222,production-3,production
+370,2,Web / Main,old,1000,250,production-1,production

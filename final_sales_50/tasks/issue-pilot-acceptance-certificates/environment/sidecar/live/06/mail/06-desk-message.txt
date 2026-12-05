@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Issue cohort-specific pilot acceptance certificates / revision 6
+
+Security reclassified buyer LAN failures under the executed isolation test.

@@ -1,0 +1,4 @@
+id,status,min_margin_bp,finance_bp_after30,edition,feed,posted_at
+trade,clear,2000,100,10,SIGNED,2026-11-11T10:00:00Z
+trade,clear,2000,100,10,SIGNED,2026-11-11T10:00:00Z
+trade,clear,2001,100,10,PREVIEW,2026-11-11T13:59:00Z

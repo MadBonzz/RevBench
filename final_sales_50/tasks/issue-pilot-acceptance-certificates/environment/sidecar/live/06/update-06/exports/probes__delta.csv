@@ -1,0 +1,6 @@
+id,unit,delay_ms,outcome,segment,edition,feed,posted_at
+T015,U00,225,buyer-lan,live,6,SIGNED,2026-11-07T10:00:00Z
+T015,U00,225,buyer-lan,live,6,SIGNED,2026-11-07T10:00:00Z
+T045,U00,315,buyer-lan,live,6,SIGNED,2026-11-07T10:02:00Z
+T030,U00,270,buyer-lan,live,6,SIGNED,2026-11-07T10:01:00Z
+T015,U00,226,buyer-lan,live,6,PREVIEW,2026-11-07T13:59:00Z

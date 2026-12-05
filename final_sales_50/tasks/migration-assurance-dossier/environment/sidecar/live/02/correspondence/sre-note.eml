@@ -1,0 +1,7 @@
+From: Commercial Programs <programs@harbor.example>
+To: Field Account Desk <fielddesk@harbor.example>
+Subject: Sre note
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Simultaneous failure is required even when separate telemetry sources each show a long outage.

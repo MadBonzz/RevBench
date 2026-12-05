@@ -1,0 +1,5 @@
+From: J. Evans, account operations
+To: account shift
+Subject: Issue cohort-specific pilot acceptance certificates / revision 4
+
+A new hardware revision now qualifies for kiosk certification.

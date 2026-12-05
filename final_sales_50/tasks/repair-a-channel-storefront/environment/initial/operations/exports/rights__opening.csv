@@ -1,0 +1,11 @@
+id,region,tier,floor_bp,selling,edition,feed,posted_at
+SW-premium,SW,premium,2601,1,0,PREVIEW,2026-11-01T13:59:00Z
+SW-standard,SW,standard,2100,1,0,SIGNED,2026-11-01T10:02:00Z
+NE-standard,NE,standard,2100,0,0,SIGNED,2026-11-01T10:00:00Z
+SW-premium,SW,premium,2600,1,0,SIGNED,2026-11-01T10:03:00Z
+NW-premium,NW,premium,2600,1,0,SIGNED,2026-11-01T10:05:00Z
+NW-standard,NW,standard,2100,1,0,SIGNED,2026-11-01T10:04:00Z
+NE-premium,NE,premium,2600,1,0,SIGNED,2026-11-01T10:01:00Z
+NE-standard,NE,standard,2100,0,0,SIGNED,2026-11-01T10:00:00Z
+NE-standard,NE,standard,2101,0,0,PREVIEW,2026-11-01T13:59:00Z
+NW-standard,NW,standard,2100,1,0,SIGNED,2026-11-01T10:04:00Z

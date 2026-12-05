@@ -1,0 +1,17 @@
+bucket,campaign,stratum,arm
+PX-542,ACQ-36,cold,exposed
+PX-776,ACQ-36,cold,holdout
+PX-402,ACQ-36,warm,exposed
+PX-218,ACQ-36,warm,holdout
+PX-698,ACQ-17,cold,exposed
+PX-260,ACQ-17,cold,holdout
+PX-496,ACQ-17,warm,exposed
+PX-878,ACQ-17,warm,holdout
+PX-598,ACQ-88,cold,exposed
+PX-373,ACQ-88,cold,holdout
+PX-830,ACQ-88,warm,exposed
+PX-801,ACQ-88,warm,holdout
+PX-944,ACQ-54,cold,exposed
+PX-429,ACQ-54,cold,holdout
+PX-873,ACQ-54,warm,exposed
+PX-755,ACQ-54,warm,holdout
