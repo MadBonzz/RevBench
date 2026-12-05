@@ -28,7 +28,17 @@ def sentences(text):
     return [s for s in re.split(r"(?<=[.!?])\s+|\n+", text) if s.strip()]
 
 
+REPORTING = re.compile(r"\b(?:not|no|wasn't|isn't)\s+(?:a\s+)?(?:statistically\s+)?significant", re.I)
+STATS_PAREN = re.compile(r"\([^()]*\b(?:CI|interval|p\s*[=<])[^()]*\)", re.I)
+
+
 def claims_in(sentence):
+    """Quantitative claims in a sentence. Figures inside a parenthetical that reports the statistics
+    (an interval or p-value), and sentences that state a result was not significant, report evidence
+    rather than claim an effect, so they are skipped."""
+    if REPORTING.search(sentence):
+        return []
+    sentence = STATS_PAREN.sub(" ", sentence)
     found = []
     for unit, pat in PATTERNS:
         for m in pat.finditer(sentence):
