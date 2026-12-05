@@ -1,0 +1,4 @@
+cohort,disposition,errors,p95_ms,proofs
+desk,accept,1,453,31
+kiosk,accept,2,455,78
+mobile,extend,0,451,41

@@ -1,0 +1,2 @@
+currency: EUR
+signed_effect_usd: 1693

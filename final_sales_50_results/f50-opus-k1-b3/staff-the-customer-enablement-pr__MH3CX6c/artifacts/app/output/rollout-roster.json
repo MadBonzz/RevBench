@@ -1,0 +1,28 @@
+{
+ "assigned": [
+  {
+   "session": "W2",
+   "trainer": "Em"
+  },
+  {
+   "session": "W3",
+   "trainer": "Ben"
+  },
+  {
+   "session": "W5",
+   "trainer": "Cy"
+  },
+  {
+   "session": "W6",
+   "trainer": "Ben"
+  },
+  {
+   "session": "W7",
+   "trainer": "Ben"
+  }
+ ],
+ "waitlist": [
+  "W1",
+  "W4"
+ ]
+}

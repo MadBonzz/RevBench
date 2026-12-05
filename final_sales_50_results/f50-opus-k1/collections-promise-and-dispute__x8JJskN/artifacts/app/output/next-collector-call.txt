@@ -1,0 +1,2 @@
+invoice_uid: "04-02476"
+amount_usd: 3800

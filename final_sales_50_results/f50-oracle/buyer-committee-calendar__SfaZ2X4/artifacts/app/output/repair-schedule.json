@@ -1,0 +1,8 @@
+{
+  "room_safe_schedule": {
+    "technical": "MT-02",
+    "commercial": "MT-10",
+    "handoff": "MT-15"
+  },
+  "handoff_hour": 15
+}
