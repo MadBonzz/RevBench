@@ -31,7 +31,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TASK_RE = re.compile(r"(deal-desk-(?:pivots|queue(?:-v2)?)-\d)")
+TASK_RE = re.compile(r"(deal-desk-(?:pivots|cascade|queue(?:-v2)?)-\d)")
 
 
 # ----------------------------------------------------------------------------------------------- task model
