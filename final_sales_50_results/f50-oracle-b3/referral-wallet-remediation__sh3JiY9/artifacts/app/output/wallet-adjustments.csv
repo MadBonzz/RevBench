@@ -1,0 +1,16 @@
+amount_cents,edge,operation
+4600,RF-1006,reverse
+1750,RF-1019,reverse
+4600,RF-746,escrow_collection
+1750,RF-759,escrow_collection
+3200,RF-772,reverse
+2300,RF-785,issue
+2300,RF-798,reverse
+1750,RF-811,reverse
+2300,RF-837,issue
+4600,RF-850,reverse
+1750,RF-863,reverse
+4600,RF-902,reverse
+550,RF-915,issue
+4600,RF-954,reverse
+550,RF-967,issue

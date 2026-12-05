@@ -1,0 +1,13 @@
+To: cms-release@merchant.example
+Subject: Checkout release approval
+
+For the preregistered phone population, checkout completion rose by 9.98% relative to control.
+The absolute conversion-rate change was 200 basis points.
+Keep the phone audience qualifier visible wherever this result appears.
+
+scope: phone
+eligible_viewers: 135000
+relative_lift_bp: 998
+absolute_lift_bp: 200
+live_placements: ["phone-modal", "sms-landing"]
+withdrawn_placements: ["app-store", "tablet-tour", "web-hero"]

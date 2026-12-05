@@ -1,0 +1,10 @@
+{
+  "notify_lots": [
+    "PK-7160",
+    "PK-7364",
+    "PK-7415",
+    "PK-7568"
+  ],
+  "units_in_external_custody": 80,
+  "onhand_affected": 1596
+}

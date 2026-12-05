@@ -1,0 +1,11 @@
+channel,contact_id,queue
+email,P01,rep-7
+email,P02,rep-7
+none,P03,suppression
+email,P04,rep-3
+none,P05,suppression
+email,P06,rep-4
+email,P07,rep-2
+email,P08,rep-2
+email,P09,rep-9
+email,P10,rep-9

@@ -1,0 +1,4 @@
+low_cash_offer: FIN-C
+low_spend_offer: GRW-B
+binding_units: 535
+buyer_terms: {"GRW-B": [3475, 929563, 1859125, 0], "FIN-C": [3730, 99778, 1995550, 60]}

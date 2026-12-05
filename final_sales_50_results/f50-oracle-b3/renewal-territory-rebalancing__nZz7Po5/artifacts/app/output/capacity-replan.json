@@ -1,0 +1,12 @@
+{
+  "assigned_hours": {
+    "Ada": 23,
+    "Ivo": 17,
+    "Paz": 29
+  },
+  "unused_hours": {
+    "Ada": 11,
+    "Ivo": 3,
+    "Paz": 13
+  }
+}

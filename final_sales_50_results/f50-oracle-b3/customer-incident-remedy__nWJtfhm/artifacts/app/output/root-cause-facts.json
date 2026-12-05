@@ -1,0 +1,10 @@
+{
+  "publish_components": [
+    "edge-cache"
+  ],
+  "withhold_components": [
+    "auth-gateway",
+    "billing",
+    "reporting"
+  ]
+}

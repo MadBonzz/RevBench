@@ -1,0 +1,7 @@
+{
+  "recovery_claim": "verified_affected_routes",
+  "incident_customer_count": 6,
+  "confirmed_components": [
+    "edge-cache"
+  ]
+}
