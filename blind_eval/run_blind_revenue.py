@@ -73,6 +73,14 @@ def answer(response):
     return "".join(texts)
 
 
+def send_request(payload):
+    req = urllib.request.Request("https://api.openai.com/v1/responses", data=payload,
+                                 headers={"Content-Type": "application/json",
+                                          "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]})
+    with urllib.request.urlopen(req, timeout=180) as stream:
+        return json.load(stream)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
@@ -92,12 +100,8 @@ def main():
             if args.dry_run:
                 print(group, digest)
                 continue
-            req = urllib.request.Request("https://api.openai.com/v1/responses", data=payload,
-                                         headers={"Content-Type": "application/json",
-                                                  "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]})
             try:
-                with urllib.request.urlopen(req, timeout=180) as stream:
-                    response = json.load(stream)
+                response = send_request(payload)
             except urllib.error.HTTPError as exc:
                 sys.exit(f"{group}: Responses API returned HTTP {exc.code}. No score recorded.")
             submission = answer(response)
