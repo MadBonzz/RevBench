@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Issue cohort-specific pilot acceptance certificates / revision 10
+
+Release the acceptance matrix after the final mobile SLA and invalid run correction.

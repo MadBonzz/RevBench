@@ -1,0 +1,9 @@
+entity,from_book_day,to_book_day,primary,overlay,primary_bp
+A17,1,32,EL,NA,6500
+A17,33,120,NA,TZ,7500
+D44,1,32,NA,TZ,6500
+D44,33,120,TZ,VM,7500
+F09,1,32,TZ,VM,6500
+F09,33,120,VM,EL,7500
+J61,1,32,VM,EL,6500
+J61,33,120,EL,NA,7500

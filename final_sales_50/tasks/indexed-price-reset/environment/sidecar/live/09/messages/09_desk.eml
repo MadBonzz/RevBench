@@ -1,0 +1,5 @@
+From: Commercial operations <casework@northfield.internal>
+Thread: Oriole Process / Reissue indexed prices under an escalator collar
+Desk sequence: 09
+
+Rider for LN-3869758 replaces only the floor with -250 bps. No other jurisdiction gets the exception.

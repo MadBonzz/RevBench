@@ -1,0 +1,4 @@
+edge,edition,upstream,channel,desk,edition_key,status
+ED-998,1,ED-215,web,desk-3,disputed,live
+ED-999,1,ED-998,wire,desk-2,disputed,live
+ED-997,1,ED-266,print,desk-1,approved,live

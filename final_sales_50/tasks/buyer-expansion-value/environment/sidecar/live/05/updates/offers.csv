@@ -1,0 +1,5 @@
+package,annual_fee_usd_cents,onboarding_usd_cents,features,state
+PN-1,2600000,320000,api|csv,signed
+PN-4,3400000,230000,api|archive|sso,signed
+PN-7,3950000,100000,archive|sso|data_room,signed
+PN-2,850000,0,archive|sso,teaser

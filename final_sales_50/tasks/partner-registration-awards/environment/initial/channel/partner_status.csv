@@ -1,0 +1,5 @@
+reseller,day_from_inclusive,day_to_exclusive,status
+Cobalt,1,14,SILVER
+Cobalt,14,90,GOLD
+Dialtone,1,18,GOLD
+Dialtone,18,90,SILVER

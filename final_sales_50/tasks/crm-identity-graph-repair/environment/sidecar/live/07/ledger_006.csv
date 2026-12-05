@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,left_profile,right_profile,source,proof_state
+12-02882,1,ISSUED, 001232,QZ-1203,P21,P23,signed_crosswalk,verified
+12-02749,01,ISSUED,BIRC / 71,RX-1202,P18,P19,signed_crosswalk,verified
+12-02651,2,ISSUED,001233,QZ-1203,P08,P22,fuzzy_match,pending
+12-02644,01,ISSUED,COPP / 74,QZ-1203,P04,P05,fuzzy_match,pending
+12-02644,2,ISSUED,001234,QZ-1203,P16,P05,fuzzy_match,pending
+12-02651,02,ISSUED, CEDA / 73,QZ-1203,P08,P22,fuzzy_match,pending
+12-02749,2,ISSUED,001231,RX-1202,P18,P19,fuzzy_match,verified
+12-02490,02,ISSUED,MERI / 72,RX-1202,P03,P14,fuzzy_match,verified
+12-02875,1,ISSUED,001231,AT-1201,P17,P19,signed_crosswalk,pending
+12-02882,04,DRAFT,MERI / 72,QZ-1203,P21,P23,fuzzy_match,verified
+12-02490,1,ISSUED, 001232,RX-1202,P12,P14,fuzzy_match,verified
+12-02651,03,VOID,CEDA / 73,QZ-1203,P08,P22,fuzzy_match,pending

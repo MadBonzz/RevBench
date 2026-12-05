@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Repair an outreach suppression queue / revision 9
+
+The suppression desk released one blanket hold; a narrower channel permission still governs.

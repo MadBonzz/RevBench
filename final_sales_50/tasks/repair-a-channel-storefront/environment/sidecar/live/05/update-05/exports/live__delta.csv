@@ -1,0 +1,5 @@
+id,tier,stock_code,region,pack,offered_cents,enabled,edition,feed,posted_at
+X2,standard,AIR2,SW,1,1100,1,5,SIGNED,2026-11-06T10:00:00Z
+X2,standard,AIR2,SW,1,1100,1,5,SIGNED,2026-11-06T10:00:00Z
+X2,standard,AIR2,SW,2,1100,1,5,PREVIEW,2026-11-06T13:59:00Z
+X6,standard,AIR2,NW,1,1100,1,5,SIGNED,2026-11-06T10:01:00Z

@@ -1,0 +1,91 @@
+record_uid,revision,signature_status,party_ref,product_ref,opening_mrr_usd,closing_mrr_usd,origin,term,recognition
+08-02399,1,ISSUED, 000833,AT-0801,0,2800,organic,services,effective
+08-02483,01,ISSUED,CEDA / 73,QZ-0803,650,0,acquired,base,effective
+08-02658,1,ISSUED,000832,RX-0802,650,180,acquired,base,effective
+08-02546,01,ISSUED,MERI / 72,AT-0801,0,1800,organic,base,proposed
+08-02413,1,ISSUED,000831,RX-0802,0,2800,organic,base,proposed
+08-02308,01,ISSUED, COPP / 74,AT-0801,0,2800,acquired,services,effective
+08-02420,2,VOID,000834,RX-0802,1400,550,acquired,services,proposed
+08-02315,01,ISSUED,CEDA / 73,QZ-0803,0,1000,acquired,base,effective
+08-02455,2,DRAFT,000833,QZ-0803,800,550,organic,services,proposed
+08-02378,02,DRAFT,MERI / 72,RX-0802,1400,1000,acquired,base,effective
+08-02336,1,ISSUED, 000834,AT-0801,800,180,organic,services,effective
+08-02553,01,ISSUED,BIRC / 71,RX-0802,650,1800,organic,services,effective
+08-02609,2,DRAFT,000831,QZ-0803,2100,1000,organic,base,effective
+08-02497,01,ISSUED,BIRC / 71,QZ-0803,2100,1800,acquired,base,proposed
+08-02672,1,ISSUED,000834,QZ-0803,350,2800,acquired,services,effective
+08-02343,01,ISSUED, CEDA / 73,RX-0802,800,0,organic,services,effective
+08-02350,1,ISSUED,000832,RX-0802,2100,180,acquired,base,proposed
+08-02679,01,ISSUED,CEDA / 73,QZ-0803,650,0,organic,base,effective
+08-02735,1,ISSUED,000833,QZ-0803,350,1000,acquired,services,effective
+08-02441,01,ISSUED,BIRC / 71,RX-0802,2100,0,organic,services,effective
+08-02756,1,ISSUED, 000834,AT-0801,2100,2800,organic,services,proposed
+08-02770,01,ISSUED,MERI / 72,QZ-0803,650,0,acquired,base,effective
+08-02686,2,DRAFT,000832,RX-0802,2100,550,organic,base,proposed
+08-02539,01,ISSUED,CEDA / 73,RX-0802,650,2800,acquired,base,effective
+08-02749,1,ISSUED,000831,AT-0801,2100,1800,acquired,base,effective
+08-02469,01,ISSUED, BIRC / 71,QZ-0803,350,0,organic,base,effective
+08-02539,2,ISSUED,000833,RX-0802,800,2800,acquired,base,effective
+08-02427,01,ISSUED,CEDA / 73,AT-0801,650,180,acquired,services,effective
+08-02700,1,ISSUED,000834,RX-0802,0,180,acquired,base,effective
+08-02721,01,ISSUED,BIRC / 71,QZ-0803,650,550,acquired,base,proposed
+08-02434,1,ISSUED, 000832,RX-0802,2100,550,organic,base,proposed
+08-02462,01,ISSUED,MERI / 72,AT-0801,800,1800,organic,base,proposed
+08-02616,1,ISSUED,000834,RX-0802,350,1000,acquired,base,proposed
+08-02497,01,ISSUED,BIRC / 71,QZ-0803,2100,1800,acquired,base,proposed
+08-02518,1,ISSUED,000832,QZ-0803,0,2800,organic,base,effective
+08-02371,01,ISSUED, CEDA / 73,QZ-0803,0,1800,organic,base,effective
+08-02476,1,ISSUED,000834,AT-0801,1400,1000,organic,base,effective
+08-02791,01,ISSUED,CEDA / 73,AT-0801,650,1800,organic,base,effective
+08-02322,1,ISSUED,000832,QZ-0803,350,2800,organic,base,effective
+08-02742,01,ISSUED,MERI / 72,RX-0802,650,1800,acquired,base,effective
+08-02301,2,ISSUED, 000831,RX-0802,1400,550,acquired,base,effective
+08-02301,02,ISSUED,BIRC / 71,RX-0802,1400,550,acquired,base,effective
+08-02511,1,VOID,000833,AT-0801,2100,1000,organic,base,effective
+08-02392,01,ISSUED,COPP / 74,AT-0801,350,1800,organic,base,effective
+08-02693,1,VOID,000831,QZ-0803,350,550,acquired,base,effective
+08-02490,01,ISSUED, MERI / 72,QZ-0803,0,550,organic,base,effective
+08-02378,1,ISSUED,000832,RX-0802,350,1000,acquired,base,effective
+08-02588,01,ISSUED,COPP / 74,RX-0802,1400,550,acquired,services,proposed
+08-02644,1,ISSUED,000834,RX-0802,350,0,organic,base,effective
+08-02532,01,ISSUED,COPP / 74,QZ-0803,650,1800,organic,services,proposed
+08-02665,1,ISSUED, 000831,QZ-0803,0,1000,organic,base,effective
+08-02574,01,ISSUED,MERI / 72,AT-0801,0,0,acquired,base,effective
+08-02455,1,ISSUED,000833,QZ-0803,1400,550,organic,services,proposed
+08-02581,01,ISSUED,BIRC / 71,QZ-0803,650,1000,organic,services,effective
+08-02686,1,ISSUED,000832,RX-0802,0,550,organic,base,proposed
+08-02623,01,ISSUED, CEDA / 73,QZ-0803,800,1000,organic,base,effective
+08-02301,1,ISSUED,000831,RX-0802,1400,550,organic,base,effective
+08-02784,01,VOID,COPP / 74,QZ-0803,2100,2800,organic,services,proposed
+08-02630,1,ISSUED,000832,QZ-0803,0,1000,organic,base,effective
+08-02364,01,ISSUED,COPP / 74,AT-0801,650,180,organic,base,effective
+08-02763,1,ISSUED, 000833,QZ-0803,650,0,acquired,services,proposed
+08-02714,01,ISSUED,MERI / 72,RX-0802,800,180,acquired,base,effective
+08-02357,1,ISSUED,000831,QZ-0803,2100,1000,organic,base,effective
+08-02791,01,ISSUED,CEDA / 73,AT-0801,650,1800,organic,base,effective
+08-02525,1,ISSUED,000831,RX-0802,350,0,organic,base,proposed
+08-02532,02,DRAFT, COPP / 74,QZ-0803,650,1000,organic,services,proposed
+08-02658,2,ISSUED,000832,RX-0802,650,550,acquired,base,effective
+08-02448,01,ISSUED,COPP / 74,RX-0802,800,0,organic,services,effective
+08-02420,1,ISSUED,000834,RX-0802,1400,1000,acquired,services,proposed
+08-02602,01,VOID,MERI / 72,QZ-0803,350,0,organic,base,proposed
+08-02329,1,VOID, 000831,AT-0801,650,2800,acquired,services,effective
+08-02595,01,ISSUED,CEDA / 73,QZ-0803,800,550,organic,services,effective
+08-02707,1,ISSUED,000833,RX-0802,650,1800,organic,services,effective
+08-02595,01,ISSUED,CEDA / 73,QZ-0803,800,550,organic,services,effective
+08-02798,1,ISSUED,000832,RX-0802,2100,2800,organic,services,proposed
+08-02504,01,ISSUED, COPP / 74,RX-0802,0,180,acquired,base,effective
+08-02777,1,ISSUED,000831,QZ-0803,2100,180,organic,base,effective
+08-02728,01,ISSUED,COPP / 74,RX-0802,350,1000,acquired,base,effective
+08-02399,1,ISSUED,000833,AT-0801,0,2800,organic,services,effective
+08-02301,03,DRAFT,BIRC / 71,RX-0802,1400,0,acquired,base,effective
+08-02560,1,ISSUED, 000834,QZ-0803,650,180,acquired,base,effective
+08-02567,01,ISSUED,CEDA / 73,AT-0801,2100,2800,acquired,base,effective
+08-02693,1,VOID,000831,QZ-0803,350,550,acquired,base,effective
+08-02406,01,ISSUED,MERI / 72,AT-0801,0,0,organic,services,proposed
+08-02609,1,ISSUED,000831,QZ-0803,2100,2800,organic,base,effective
+08-02651,01,ISSUED, CEDA / 73,AT-0801,1400,180,acquired,services,effective
+08-02763,2,DRAFT,000833,QZ-0803,650,0,acquired,services,proposed
+08-02637,01,ISSUED,BIRC / 71,RX-0802,350,1000,acquired,base,effective
+08-02777,2,ISSUED,000831,QZ-0803,2100,1800,organic,base,effective
+08-02385,01,ISSUED,BIRC / 71,QZ-0803,650,0,organic,base,effective

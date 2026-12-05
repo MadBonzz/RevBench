@@ -1,0 +1,6 @@
+clip,ref,kind,surface
+K1,R-A,verbatim,sales_deck
+K2,R-G,verbatim,sales_deck
+K3,R-H,verbatim,sales_deck
+K4,R-D,paraphrase,sales_deck
+K5,R-D,verbatim,website

@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Adjudicate aftermarket returns / revision 9
+
+A backdated signed ticket belongs to a previously serviced serial.

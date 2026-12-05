@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,creative,placement_day,vendor_invoice,media_cost_usd,approval,proof
+11-02819,1,ISSUED, 001131,QZ-1103,CR-03,15,V-918,475,prior,seller_recap
+11-02826,01,ISSUED,MERI / 72,RX-1102,CR-04,62,V-919,750,prior,publisher_log
+11-02826,4,DRAFT,001132,RX-1102,CR-04,62,V-919,1800,prior,publisher_log
+11-02399,01,ISSUED,CEDA / 73,QZ-1103,CR-03,39,V-914,450,prior,publisher_log
+11-02560,1,ISSUED,001134,RX-1102,CR-02,14,V-937,850,prior,publisher_log
+11-02791,02,VOID, CEDA / 73,AT-1101,CR-11,65,V-914,500,verbal,publisher_log
+11-02483,2,ISSUED,001133,QZ-1103,CR-03,27,V-919,1750,prior,publisher_log
+11-02791,01,ISSUED,CEDA / 73,AT-1101,CR-11,65,V-914,500,verbal,publisher_log
+11-02791,1,ISSUED,001133,AT-1101,CR-11,65,V-914,500,verbal,publisher_log
+11-02560,02,ISSUED,COPP / 74,RX-1102,CR-05,14,V-937,850,prior,publisher_log
+11-02399,2,ISSUED, 001133,QZ-1103,CR-03,41,V-914,450,prior,publisher_log
+11-02483,01,ISSUED,CEDA / 73,QZ-1103,CR-03,27,V-926,1750,prior,publisher_log

@@ -1,0 +1,6 @@
+slot,audience,qualifier_visible
+web-hero,all_devices,yes
+phone-modal,phone,yes
+app-store,phone,no
+sms-landing,phone,yes
+tablet-tour,tablet,yes

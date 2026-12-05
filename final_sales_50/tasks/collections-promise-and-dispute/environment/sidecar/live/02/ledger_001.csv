@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,invoice_day,face_usd,remittance_usd,bank_status,case_status,promise_day
+04-02700,2,VOID, 000434,RX-0402,33,2600,2700,unapplied,clear,80
+04-02721,02,ISSUED,BIRC / 71,RX-0402,6,4100,2050,matched,disputed,77
+04-02315,2,ISSUED,000433,QZ-0403,42,4000,850,matched,clear,68
+04-02805,01,ISSUED,MERI / 72,RX-0402,7,1300,0,returned,disputed,79
+04-02700,1,ISSUED,000434,RX-0402,33,2600,2700,unapplied,clear,80
+04-02812,04,DRAFT, CEDA / 73,QZ-0403,9,3200,3300,unapplied,disputed,59
+04-02812,1,ISSUED,000433,QZ-0403,21,3200,3300,unapplied,disputed,59
+04-02483,02,ISSUED,CEDA / 73,RX-0402,40,1000,500,unapplied,clear,73
+04-02700,1,ISSUED,000434,RX-0402,33,2600,2700,unapplied,clear,80
+04-02315,01,ISSUED,CEDA / 73,QZ-0403,42,4000,0,matched,clear,68
+04-02721,1,ISSUED, 000431,RX-0402,6,4100,2050,matched,promised,77
+04-02483,01,ISSUED,CEDA / 73,RX-0402,40,1000,500,unapplied,disputed,73

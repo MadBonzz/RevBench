@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,arm,days_observed,eligible_contacts,wins,returns,assignment
+03-02588,1,ISSUED, 000334,QZ-0303,treatment,11,49,12,2,seller_override
+03-02665,02,ISSUED,BIRC / 71,QZ-0303,treatment,39,39,6,0,seller_override
+03-02665,2,ISSUED,000331,QZ-0303,treatment,39,39,6,0,seller_override
+03-02665,03,VOID,BIRC / 71,QZ-0303,treatment,39,39,6,0,seller_override
+03-02371,2,ISSUED,000333,QZ-0303,treatment,30,50,16,0,lottery
+03-02588,02,ISSUED, COPP / 74,QZ-0303,treatment,11,40,12,2,seller_override
+03-02910,1,ISSUED,000334,RX-0302,holdout,28,40,3,1,lottery
+03-02371,01,ISSUED,CEDA / 73,QZ-0303,treatment,18,50,16,0,lottery
+03-02903,1,ISSUED,000333,AT-0301,holdout,22,23,3,2,lottery
+03-02721,02,ISSUED,BIRC / 71,QZ-0303,treatment,42,26,9,2,lottery
+03-02721,1,ISSUED, 000331,QZ-0303,holdout,42,26,9,2,lottery
+03-02910,04,DRAFT,COPP / 74,RX-0302,holdout,30,40,3,1,lottery

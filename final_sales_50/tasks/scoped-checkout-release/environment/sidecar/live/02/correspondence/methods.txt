@@ -1,0 +1,1 @@
+Growth asks for the absolute rate movement, not percent change.

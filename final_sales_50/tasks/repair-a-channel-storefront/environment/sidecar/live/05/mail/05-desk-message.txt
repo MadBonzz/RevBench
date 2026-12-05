@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Repair a channel storefront / revision 5
+
+A bundling update changed the item count promised by two product pages.

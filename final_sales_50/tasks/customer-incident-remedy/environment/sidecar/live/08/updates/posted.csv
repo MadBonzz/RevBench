@@ -1,0 +1,5 @@
+journal,revision,account,state,amount_cents
+J1,1,AC-218,posted,15000
+J1,2,AC-218,posted,10000
+J2,1,AC-319,draft,16000
+J3,1,AC-679,posted,9000

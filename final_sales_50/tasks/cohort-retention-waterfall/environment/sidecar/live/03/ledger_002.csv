@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,opening_mrr_usd,closing_mrr_usd,origin,term,recognition
+08-02546,2,ISSUED, 000832,AT-0801,0,1800,organic,base,effective
+08-02385,01,ISSUED,BIRC / 71,QZ-0803,650,0,organic,base,effective
+08-02385,2,VOID,000831,QZ-0803,650,0,organic,base,effective
+08-02385,01,ISSUED,BIRC / 71,QZ-0803,650,0,organic,base,effective
+08-02630,2,ISSUED,000832,QZ-0803,350,1000,organic,base,effective
+08-02826,04,DRAFT, MERI / 72,RX-0802,650,550,organic,base,effective
+08-02819,1,ISSUED,000831,QZ-0803,0,180,organic,base,proposed
+08-02546,01,ISSUED,MERI / 72,AT-0801,0,1800,organic,base,proposed
+08-02630,1,ISSUED,000832,QZ-0803,0,1000,organic,base,effective
+08-02357,01,ISSUED,BIRC / 71,QZ-0803,2100,1000,organic,base,effective
+08-02826,1,ISSUED, 000832,RX-0802,650,180,organic,base,effective
+08-02357,02,ISSUED,BIRC / 71,QZ-0803,1400,1000,organic,base,effective

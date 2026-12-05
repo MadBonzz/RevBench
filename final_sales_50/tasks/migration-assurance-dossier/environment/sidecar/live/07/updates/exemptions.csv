@@ -1,0 +1,5 @@
+account,start_utc,end_utc,sign,notice
+F61,0,800,yes,timely
+F68,0,1100,no,timely
+F75,0,900,yes,late
+F83,0,700,yes,timely

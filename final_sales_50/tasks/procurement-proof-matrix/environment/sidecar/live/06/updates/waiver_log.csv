@@ -1,0 +1,4 @@
+clause,signed_by,scope
+CL-78,buyer_procurement,this_bid
+CL-77,account_rep,this_bid
+CL-74,buyer_procurement,other_bid

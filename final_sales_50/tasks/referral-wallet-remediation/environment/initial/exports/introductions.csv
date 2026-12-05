@@ -1,0 +1,73 @@
+edge,v,sign,giver_alias,new_alias,event_day,state
+RF-1006,03,yes, m-1156,M-1037,80,confirmed
+RF-941,1,yes,M-901,M-1173,27,pending
+RF-746,03,yes, m-867,M-833,12,confirmed
+RF-954,1,yes,M-935,M-1190,28,pending
+RF-889,03,yes, m-1088,M-1105,23,confirmed
+RF-811,4,no,M-952,M-969,17,rejected
+RF-928,4,no,M-1139,M-1156,26,rejected
+RF-720,1,yes,M-833,M-850,10,pending
+RF-1006,4,no,M-1156,M-1037,80,rejected
+RF-798,1,yes,M-901,M-952,16,pending
+RF-733,1,yes,M-850,M-867,11,pending
+RF-824,1,yes,M-901,M-1003,18,pending
+RF-824,4,no,M-901,M-1003,18,rejected
+RF-954,4,no,M-935,M-1190,28,rejected
+RF-798,03,yes, m-901,M-952,16,confirmed
+RF-772,03,yes, m-901,M-918,14,confirmed
+RF-980,03,yes, m-1037,M-1224,30,confirmed
+RF-902,4,no,M-1105,M-1122,24,rejected
+RF-837,1,yes,M-1003,M-1020,19,pending
+RF-759,03,yes, m-867,M-986,13,confirmed
+RF-811,03,yes, m-952,M-969,17,confirmed
+RF-863,1,yes,M-1037,M-1054,21,pending
+RF-902,03,yes, m-1105,M-1122,24,confirmed
+RF-850,1,yes,M-1020,M-1037,20,pending
+RF-902,1,yes,M-1105,M-1122,24,pending
+RF-863,03,yes, m-1037,M-1054,21,confirmed
+RF-876,1,yes,M-1071,M-1088,22,pending
+RF-1006,1,yes,M-1156,M-1037,80,pending
+RF-993,03,yes, m-1207,M-952,80,confirmed
+RF-993,4,no,M-1207,M-952,80,rejected
+RF-824,03,yes, m-901,M-1003,18,confirmed
+RF-811,1,yes,M-952,M-969,17,pending
+RF-720,03,yes, m-833,M-850,10,confirmed
+RF-876,03,yes, m-1071,M-1088,22,confirmed
+RF-889,1,yes,M-1088,M-1105,23,pending
+RF-785,03,yes, m-918,M-935,15,confirmed
+RF-772,1,yes,M-901,M-918,14,pending
+RF-863,4,no,M-1037,M-1054,21,rejected
+RF-967,4,no,M-969,M-1207,29,rejected
+RF-941,4,no,M-901,M-1173,27,rejected
+RF-1019,1,yes,M-952,M-1190,80,pending
+RF-720,4,no,M-833,M-850,10,rejected
+RF-733,4,no,M-850,M-867,11,rejected
+RF-746,4,no,M-867,M-833,12,rejected
+RF-954,03,yes, m-935,M-1190,28,confirmed
+RF-785,1,yes,M-918,M-935,15,pending
+RF-928,03,yes, m-1139,M-1156,26,confirmed
+RF-785,4,no,M-918,M-935,15,rejected
+RF-967,03,yes, m-969,M-1207,29,confirmed
+RF-941,03,yes, m-901,M-1173,27,confirmed
+RF-1019,4,no,M-952,M-1190,80,rejected
+RF-772,4,no,M-901,M-918,14,rejected
+RF-915,03,yes, m-1071,M-1139,25,confirmed
+RF-889,4,no,M-1088,M-1105,23,rejected
+RF-993,1,yes,M-1207,M-952,80,pending
+RF-915,1,yes,M-1071,M-1139,25,pending
+RF-980,4,no,M-1037,M-1224,30,rejected
+RF-759,4,no,M-867,M-986,13,rejected
+RF-837,4,no,M-1003,M-1020,19,rejected
+RF-915,4,no,M-1071,M-1139,25,rejected
+RF-746,1,yes,M-867,M-833,12,pending
+RF-967,1,yes,M-969,M-1207,29,pending
+RF-980,1,yes,M-1037,M-1224,30,pending
+RF-733,03,yes, m-850,M-867,11,confirmed
+RF-850,4,no,M-1020,M-1037,20,rejected
+RF-798,4,no,M-901,M-952,16,rejected
+RF-876,4,no,M-1071,M-1088,22,rejected
+RF-850,03,yes, m-1020,M-1037,20,confirmed
+RF-759,1,yes,M-867,M-986,13,pending
+RF-928,1,yes,M-1139,M-1156,26,pending
+RF-837,03,yes, m-1003,M-1020,19,confirmed
+RF-1019,03,yes, m-952,M-1190,80,confirmed

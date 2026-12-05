@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,creative,placement_day,vendor_invoice,media_cost_usd,approval,proof
+11-02441,1,ISSUED, 001131,QZ-1103,CR-09,45,V-920,425,prior,publisher_log
+11-02861,01,ISSUED,MERI / 72,RX-1102,CR-09,28,V-924,1575,prior,publisher_log
+11-02434,1,ISSUED,001132,QZ-1103,CR-08,21,V-919,750,verbal,seller_recap
+11-02455,02,ISSUED,CEDA / 73,AT-1101,CR-11,64,V-947,900,prior,publisher_log
+11-02441,2,ISSUED,001131,QZ-1103,CR-09,55,V-920,425,prior,publisher_log
+11-02434,02,VOID, MERI / 72,QZ-1103,CR-08,21,V-919,750,verbal,seller_recap
+11-02455,1,ISSUED,001133,AT-1101,CR-11,64,V-922,900,prior,publisher_log
+11-02868,01,ISSUED,CEDA / 73,QZ-1103,CR-10,39,V-925,1975,prior,seller_recap
+11-02504,1,ISSUED,001132,QZ-1103,CR-06,30,V-929,725,prior,publisher_log
+11-02504,02,ISSUED,MERI / 72,QZ-1103,CR-06,36,V-929,725,prior,publisher_log
+11-02868,4,DRAFT, 001133,QZ-1103,CR-01,39,V-925,1975,prior,seller_recap
+11-02434,01,ISSUED,MERI / 72,QZ-1103,CR-08,21,V-919,750,verbal,seller_recap

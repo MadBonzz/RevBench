@@ -1,0 +1,4 @@
+id,max_unit,min_days,max_months,min_service,qty,edition,feed,posted_at
+signed,4450,45,12,base,140,2,SIGNED,2026-11-03T10:00:00Z
+signed,4451,45,12,base,140,2,PREVIEW,2026-11-03T13:59:00Z
+signed,4450,45,12,base,140,2,SIGNED,2026-11-03T10:00:00Z

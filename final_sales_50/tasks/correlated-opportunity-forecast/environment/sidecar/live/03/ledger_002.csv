@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,program,amount_usd,seller_call,buyer_proof,close_day,margin_bp,dependency
+09-02434,2,ISSUED, 000932,QZ-0903,G-09,2000,commit,email,70,1300,lab
+09-02560,01,ISSUED,COPP / 74,QZ-0903,G-01,8700,likely,signed,73,1300,clearance
+09-02805,1,ISSUED,000932,QZ-0903,G-09,5500,commit,email,86,1600,none
+09-02805,02,ISSUED,MERI / 72,QZ-0903,G-09,5500,commit,rep_note,86,1600,none
+09-02560,1,ISSUED,000934,QZ-0903,G-01,8700,likely,signed,73,1300,clearance
+09-02819,01,ISSUED, BIRC / 71,QZ-0903,G-03,7800,commit,signed,64,2000,none
+09-02770,1,ISSUED,000932,QZ-0903,G-10,9600,commit,signed,79,1600,lab
+09-02826,01,ISSUED,MERI / 72,AT-0901,G-05,2700,commit,signed,64,1600,clearance
+09-02434,1,ISSUED,000932,QZ-0903,G-09,2000,commit,email,70,1600,lab
+09-02826,04,DRAFT,MERI / 72,AT-0901,G-05,2700,commit,rep_note,64,1600,clearance
+09-02770,2,ISSUED, 000932,QZ-0903,G-10,9600,commit,signed,79,1600,clearance
+09-02560,02,VOID,COPP / 74,QZ-0903,G-01,8700,likely,signed,73,1300,clearance

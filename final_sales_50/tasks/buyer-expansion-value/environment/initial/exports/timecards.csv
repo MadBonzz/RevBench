@@ -1,0 +1,289 @@
+card,revision,clock,phase,completed_items,minutes,work_class
+DC-17/7/after,1,Lyon / A,after,166,1810,in_scope
+DC-21/6/beforeT,1,Maple Clock,before,12,1000,training
+DC-21/7/before,1,Maple Clock,before,160,2390,in_scope
+DC-17/5/beforeT,1,Lyon / A,before,12,1000,training
+DC-21/10/after,2,Maple Clock,after,140,1260,in_scope
+DC-17/6/after,1,Lyon / A,after,146,1608,in_scope
+DC-48/7/after,1,U.S. East,after,163,2758,in_scope
+DC-21/5/before,2,Maple Clock,before,120,1682,in_scope
+DC-21/10/afterT,1,Maple Clock,after,12,1000,training
+DC-70/8/before,1,West.4,before,109,1351,in_scope
+DC-70/2/before,1,West.4,before,149,1791,in_scope
+DC-21/9/beforeT,1,Maple Clock,before,12,1000,training
+DC-17/4/afterT,1,Lyon / A,after,12,1000,training
+DC-70/11/before,2,West.4,before,169,1861,in_scope
+DC-70/1/after,2,West.4,after,129,1161,in_scope
+DC-21/1/afterT,1,Maple Clock,after,12,1000,training
+DC-17/9/after,1,Lyon / A,after,126,1408,in_scope
+DC-70/7/after,2,West.4,after,169,1521,in_scope
+DC-70/1/before,1,West.4,before,129,1569,in_scope
+DC-17/10/after,1,Lyon / A,after,146,1610,in_scope
+DC-70/0/afterT,1,West.4,after,12,1000,training
+DC-48/8/before,1,U.S. East,before,103,2418,in_scope
+DC-21/0/before,2,Maple Clock,before,100,1398,in_scope
+DC-48/1/before,1,U.S. East,before,123,2856,in_scope
+DC-17/1/after,1,Lyon / A,after,126,1410,in_scope
+DC-17/7/before,1,Lyon / A,before,166,3138,in_scope
+DC-70/7/before,1,West.4,before,169,2009,in_scope
+DC-48/10/afterT,1,U.S. East,after,12,1000,training
+DC-48/3/after,1,U.S. East,after,163,2756,in_scope
+DC-21/3/beforeT,1,Maple Clock,before,12,1000,training
+DC-70/11/after,1,West.4,after,169,1673,in_scope
+DC-70/2/beforeT,1,West.4,before,12,1000,training
+DC-70/7/after,1,West.4,after,169,1671,in_scope
+DC-17/8/before,1,Lyon / A,before,106,2060,in_scope
+DC-70/9/before,2,West.4,before,129,1417,in_scope
+DC-70/3/before,2,West.4,before,169,1857,in_scope
+DC-21/10/beforeT,1,Maple Clock,before,12,1000,training
+DC-48/0/afterT,1,U.S. East,after,12,1000,training
+DC-70/6/before,2,West.4,before,149,1637,in_scope
+DC-48/2/afterT,1,U.S. East,after,12,1000,training
+DC-17/5/after,2,Lyon / A,after,126,1262,in_scope
+DC-17/11/before,2,Lyon / A,before,166,2990,in_scope
+DC-70/2/afterT,1,West.4,after,12,1000,training
+DC-21/6/afterT,1,Maple Clock,after,12,1000,training
+DC-48/7/before,2,U.S. East,before,163,3586,in_scope
+DC-48/2/after,1,U.S. East,after,143,2440,in_scope
+DC-17/1/before,1,Lyon / A,before,126,2418,in_scope
+DC-21/2/before,2,Maple Clock,before,140,1962,in_scope
+DC-17/5/after,1,Lyon / A,after,126,1412,in_scope
+DC-17/7/afterT,1,Lyon / A,after,12,1000,training
+DC-48/5/beforeT,1,U.S. East,before,12,1000,training
+DC-21/8/after,1,Maple Clock,after,100,1052,in_scope
+DC-70/3/afterT,1,West.4,after,12,1000,training
+DC-17/4/after,1,Lyon / A,after,106,1210,in_scope
+DC-21/1/before,2,Maple Clock,before,120,1680,in_scope
+DC-17/8/afterT,1,Lyon / A,after,12,1000,training
+DC-21/6/before,2,Maple Clock,before,140,1958,in_scope
+DC-17/3/beforeT,1,Lyon / A,before,12,1000,training
+DC-48/3/before,1,U.S. East,before,163,3734,in_scope
+DC-17/6/before,2,Lyon / A,before,146,2626,in_scope
+DC-17/2/before,2,Lyon / A,before,146,2630,in_scope
+DC-17/2/before,1,Lyon / A,before,146,2780,in_scope
+DC-17/11/before,1,Lyon / A,before,166,3140,in_scope
+DC-48/5/after,1,U.S. East,after,123,2120,in_scope
+DC-48/5/afterT,1,U.S. East,after,12,1000,training
+DC-17/8/before,2,Lyon / A,before,106,1910,in_scope
+DC-70/4/after,1,West.4,after,109,1131,in_scope
+DC-70/4/beforeT,1,West.4,before,12,1000,training
+DC-17/0/after,2,Lyon / A,after,106,1058,in_scope
+DC-21/3/before,2,Maple Clock,before,160,2238,in_scope
+DC-17/4/after,2,Lyon / A,after,106,1060,in_scope
+DC-48/9/before,2,U.S. East,before,123,2704,in_scope
+DC-21/10/after,1,Maple Clock,after,140,1410,in_scope
+DC-21/10/before,2,Maple Clock,before,140,1960,in_scope
+DC-17/9/after,2,Lyon / A,after,126,1258,in_scope
+DC-48/4/after,1,U.S. East,after,103,1798,in_scope
+DC-17/3/afterT,1,Lyon / A,after,12,1000,training
+DC-21/11/afterT,1,Maple Clock,after,12,1000,training
+DC-17/3/before,1,Lyon / A,before,166,3136,in_scope
+DC-70/3/before,1,West.4,before,169,2007,in_scope
+DC-17/10/beforeT,1,Lyon / A,before,12,1000,training
+DC-48/0/beforeT,1,U.S. East,before,12,1000,training
+DC-70/5/after,2,West.4,after,129,1163,in_scope
+DC-21/11/after,1,Maple Clock,after,160,1592,in_scope
+DC-70/6/afterT,1,West.4,after,12,1000,training
+DC-21/5/afterT,1,Maple Clock,after,12,1000,training
+DC-17/9/beforeT,1,Lyon / A,before,12,1000,training
+DC-21/2/afterT,1,Maple Clock,after,12,1000,training
+DC-17/0/before,1,Lyon / A,before,106,2056,in_scope
+DC-48/0/after,1,U.S. East,after,103,1796,in_scope
+DC-17/10/before,2,Lyon / A,before,146,2628,in_scope
+DC-21/5/after,2,Maple Clock,after,120,1082,in_scope
+DC-70/0/before,2,West.4,before,109,1197,in_scope
+DC-48/8/beforeT,1,U.S. East,before,12,1000,training
+DC-48/1/before,2,U.S. East,before,123,2706,in_scope
+DC-48/4/before,1,U.S. East,before,103,2416,in_scope
+DC-48/1/after,1,U.S. East,after,123,2118,in_scope
+DC-48/0/before,2,U.S. East,before,103,2264,in_scope
+DC-48/10/after,2,U.S. East,after,143,2288,in_scope
+DC-48/6/beforeT,1,U.S. East,before,12,1000,training
+DC-48/9/beforeT,1,U.S. East,before,12,1000,training
+DC-17/4/beforeT,1,Lyon / A,before,12,1000,training
+DC-70/8/after,2,West.4,after,109,983,in_scope
+DC-21/8/after,2,Maple Clock,after,100,902,in_scope
+DC-70/4/afterT,1,West.4,after,12,1000,training
+DC-21/7/after,2,Maple Clock,after,160,1440,in_scope
+DC-70/5/before,2,West.4,before,129,1421,in_scope
+DC-17/6/before,1,Lyon / A,before,146,2776,in_scope
+DC-48/10/beforeT,1,U.S. East,before,12,1000,training
+DC-17/8/beforeT,1,Lyon / A,before,12,1000,training
+DC-48/6/before,1,U.S. East,before,143,3294,in_scope
+DC-17/11/after,2,Lyon / A,after,166,1662,in_scope
+DC-17/7/before,2,Lyon / A,before,166,2988,in_scope
+DC-70/9/afterT,1,West.4,after,12,1000,training
+DC-21/7/beforeT,1,Maple Clock,before,12,1000,training
+DC-21/9/before,2,Maple Clock,before,120,1678,in_scope
+DC-70/7/before,2,West.4,before,169,1859,in_scope
+DC-48/1/beforeT,1,U.S. East,before,12,1000,training
+DC-21/3/afterT,1,Maple Clock,after,12,1000,training
+DC-48/3/after,2,U.S. East,after,163,2606,in_scope
+DC-17/3/after,2,Lyon / A,after,166,1658,in_scope
+DC-70/6/beforeT,1,West.4,before,12,1000,training
+DC-21/5/before,1,Maple Clock,before,120,1832,in_scope
+DC-48/9/before,1,U.S. East,before,123,2854,in_scope
+DC-21/5/beforeT,1,Maple Clock,before,12,1000,training
+DC-48/11/after,2,U.S. East,after,163,2610,in_scope
+DC-21/1/beforeT,1,Maple Clock,before,12,1000,training
+DC-17/11/afterT,1,Lyon / A,after,12,1000,training
+DC-17/9/afterT,1,Lyon / A,after,12,1000,training
+DC-48/3/before,2,U.S. East,before,163,3584,in_scope
+DC-17/8/after,1,Lyon / A,after,106,1212,in_scope
+DC-17/9/before,2,Lyon / A,before,126,2266,in_scope
+DC-21/0/beforeT,1,Maple Clock,before,12,1000,training
+DC-48/0/before,1,U.S. East,before,103,2414,in_scope
+DC-70/3/beforeT,1,West.4,before,12,1000,training
+DC-17/0/afterT,1,Lyon / A,after,12,1000,training
+DC-70/9/before,1,West.4,before,129,1567,in_scope
+DC-21/11/beforeT,1,Maple Clock,before,12,1000,training
+DC-70/10/before,1,West.4,before,149,1789,in_scope
+DC-21/9/after,1,Maple Clock,after,120,1228,in_scope
+DC-17/10/afterT,1,Lyon / A,after,12,1000,training
+DC-17/0/beforeT,1,Lyon / A,before,12,1000,training
+DC-48/3/beforeT,1,U.S. East,before,12,1000,training
+DC-21/1/after,1,Maple Clock,after,120,1230,in_scope
+DC-17/3/before,2,Lyon / A,before,166,2986,in_scope
+DC-21/9/afterT,1,Maple Clock,after,12,1000,training
+DC-48/11/before,2,U.S. East,before,163,3588,in_scope
+DC-48/2/before,1,U.S. East,before,143,3298,in_scope
+DC-17/0/before,2,Lyon / A,before,106,1906,in_scope
+DC-48/7/afterT,1,U.S. East,after,12,1000,training
+DC-21/4/before,2,Maple Clock,before,100,1400,in_scope
+DC-21/0/before,1,Maple Clock,before,100,1548,in_scope
+DC-48/1/after,2,U.S. East,after,123,1968,in_scope
+DC-70/0/after,1,West.4,after,109,1129,in_scope
+DC-17/4/before,2,Lyon / A,before,106,1908,in_scope
+DC-21/11/before,2,Maple Clock,before,160,2242,in_scope
+DC-48/6/after,2,U.S. East,after,143,2286,in_scope
+DC-70/2/before,2,West.4,before,149,1641,in_scope
+DC-17/1/beforeT,1,Lyon / A,before,12,1000,training
+DC-21/9/after,2,Maple Clock,after,120,1078,in_scope
+DC-21/4/before,1,Maple Clock,before,100,1550,in_scope
+DC-17/2/afterT,1,Lyon / A,after,12,1000,training
+DC-21/0/afterT,1,Maple Clock,after,12,1000,training
+DC-48/8/after,2,U.S. East,after,103,1650,in_scope
+DC-48/11/beforeT,1,U.S. East,before,12,1000,training
+DC-70/11/before,1,West.4,before,169,2011,in_scope
+DC-17/8/after,2,Lyon / A,after,106,1062,in_scope
+DC-70/8/beforeT,1,West.4,before,12,1000,training
+DC-21/2/after,1,Maple Clock,after,140,1412,in_scope
+DC-70/3/after,2,West.4,after,169,1519,in_scope
+DC-70/6/after,1,West.4,after,149,1489,in_scope
+DC-70/6/after,2,West.4,after,149,1339,in_scope
+DC-21/9/before,1,Maple Clock,before,120,1828,in_scope
+DC-70/1/after,1,West.4,after,129,1311,in_scope
+DC-17/10/after,2,Lyon / A,after,146,1460,in_scope
+DC-70/5/afterT,1,West.4,after,12,1000,training
+DC-48/9/after,2,U.S. East,after,123,1966,in_scope
+DC-21/7/before,2,Maple Clock,before,160,2240,in_scope
+DC-17/3/after,1,Lyon / A,after,166,1808,in_scope
+DC-48/2/beforeT,1,U.S. East,before,12,1000,training
+DC-21/8/before,2,Maple Clock,before,100,1402,in_scope
+DC-21/10/before,1,Maple Clock,before,140,2110,in_scope
+DC-70/2/after,1,West.4,after,149,1493,in_scope
+DC-17/6/afterT,1,Lyon / A,after,12,1000,training
+DC-70/0/after,2,West.4,after,109,979,in_scope
+DC-21/5/after,1,Maple Clock,after,120,1232,in_scope
+DC-48/8/after,1,U.S. East,after,103,1800,in_scope
+DC-70/10/before,2,West.4,before,149,1639,in_scope
+DC-21/0/after,2,Maple Clock,after,100,898,in_scope
+DC-21/7/afterT,1,Maple Clock,after,12,1000,training
+DC-17/1/before,2,Lyon / A,before,126,2268,in_scope
+DC-21/2/before,1,Maple Clock,before,140,2112,in_scope
+DC-17/6/after,2,Lyon / A,after,146,1458,in_scope
+DC-48/2/before,2,U.S. East,before,143,3148,in_scope
+DC-17/7/beforeT,1,Lyon / A,before,12,1000,training
+DC-21/1/before,1,Maple Clock,before,120,1830,in_scope
+DC-70/8/afterT,1,West.4,after,12,1000,training
+DC-21/4/after,2,Maple Clock,after,100,900,in_scope
+DC-48/6/afterT,1,U.S. East,after,12,1000,training
+DC-21/7/after,1,Maple Clock,after,160,1590,in_scope
+DC-21/11/after,2,Maple Clock,after,160,1442,in_scope
+DC-48/7/after,2,U.S. East,after,163,2608,in_scope
+DC-21/2/after,2,Maple Clock,after,140,1262,in_scope
+DC-70/5/beforeT,1,West.4,before,12,1000,training
+DC-17/6/beforeT,1,Lyon / A,before,12,1000,training
+DC-48/11/before,1,U.S. East,before,163,3738,in_scope
+DC-21/3/after,1,Maple Clock,after,160,1588,in_scope
+DC-70/8/after,1,West.4,after,109,1133,in_scope
+DC-21/4/after,1,Maple Clock,after,100,1050,in_scope
+DC-70/10/after,1,West.4,after,149,1491,in_scope
+DC-17/2/beforeT,1,Lyon / A,before,12,1000,training
+DC-17/4/before,1,Lyon / A,before,106,2058,in_scope
+DC-17/2/after,1,Lyon / A,after,146,1612,in_scope
+DC-17/5/before,2,Lyon / A,before,126,2270,in_scope
+DC-70/2/after,2,West.4,after,149,1343,in_scope
+DC-48/11/after,1,U.S. East,after,163,2760,in_scope
+DC-70/3/after,1,West.4,after,169,1669,in_scope
+DC-70/10/beforeT,1,West.4,before,12,1000,training
+DC-17/1/after,2,Lyon / A,after,126,1260,in_scope
+DC-48/8/afterT,1,U.S. East,after,12,1000,training
+DC-21/8/before,1,Maple Clock,before,100,1552,in_scope
+DC-21/2/beforeT,1,Maple Clock,before,12,1000,training
+DC-21/6/before,1,Maple Clock,before,140,2108,in_scope
+DC-70/7/beforeT,1,West.4,before,12,1000,training
+DC-17/7/after,2,Lyon / A,after,166,1660,in_scope
+DC-70/11/afterT,1,West.4,after,12,1000,training
+DC-70/7/afterT,1,West.4,after,12,1000,training
+DC-17/0/after,1,Lyon / A,after,106,1208,in_scope
+DC-17/5/before,1,Lyon / A,before,126,2420,in_scope
+DC-48/10/after,1,U.S. East,after,143,2438,in_scope
+DC-17/1/afterT,1,Lyon / A,after,12,1000,training
+DC-21/8/beforeT,1,Maple Clock,before,12,1000,training
+DC-70/0/before,1,West.4,before,109,1347,in_scope
+DC-70/4/before,1,West.4,before,109,1349,in_scope
+DC-70/5/after,1,West.4,after,129,1313,in_scope
+DC-48/0/after,2,U.S. East,after,103,1646,in_scope
+DC-17/9/before,1,Lyon / A,before,126,2416,in_scope
+DC-48/8/before,2,U.S. East,before,103,2268,in_scope
+DC-48/9/afterT,1,U.S. East,after,12,1000,training
+DC-48/10/before,1,U.S. East,before,143,3296,in_scope
+DC-48/5/after,2,U.S. East,after,123,1970,in_scope
+DC-48/4/after,2,U.S. East,after,103,1648,in_scope
+DC-48/7/beforeT,1,U.S. East,before,12,1000,training
+DC-48/6/before,2,U.S. East,before,143,3144,in_scope
+DC-48/3/afterT,1,U.S. East,after,12,1000,training
+DC-21/3/before,1,Maple Clock,before,160,2388,in_scope
+DC-70/9/after,1,West.4,after,129,1309,in_scope
+DC-48/5/before,2,U.S. East,before,123,2708,in_scope
+DC-17/11/after,1,Lyon / A,after,166,1812,in_scope
+DC-21/0/after,1,Maple Clock,after,100,1048,in_scope
+DC-21/3/after,2,Maple Clock,after,160,1438,in_scope
+DC-48/4/afterT,1,U.S. East,after,12,1000,training
+DC-70/1/before,2,West.4,before,129,1419,in_scope
+DC-70/10/afterT,1,West.4,after,12,1000,training
+DC-70/10/after,2,West.4,after,149,1341,in_scope
+DC-48/5/before,1,U.S. East,before,123,2858,in_scope
+DC-48/6/after,1,U.S. East,after,143,2436,in_scope
+DC-21/6/after,1,Maple Clock,after,140,1408,in_scope
+DC-48/2/after,2,U.S. East,after,143,2290,in_scope
+DC-48/11/afterT,1,U.S. East,after,12,1000,training
+DC-17/10/before,1,Lyon / A,before,146,2778,in_scope
+DC-70/0/beforeT,1,West.4,before,12,1000,training
+DC-70/4/before,2,West.4,before,109,1199,in_scope
+DC-21/6/after,2,Maple Clock,after,140,1258,in_scope
+DC-70/1/beforeT,1,West.4,before,12,1000,training
+DC-48/7/before,1,U.S. East,before,163,3736,in_scope
+DC-70/4/after,2,West.4,after,109,981,in_scope
+DC-48/10/before,2,U.S. East,before,143,3146,in_scope
+DC-48/9/after,1,U.S. East,after,123,2116,in_scope
+DC-48/1/afterT,1,U.S. East,after,12,1000,training
+DC-48/4/before,2,U.S. East,before,103,2266,in_scope
+DC-70/11/after,2,West.4,after,169,1523,in_scope
+DC-21/4/beforeT,1,Maple Clock,before,12,1000,training
+DC-70/9/after,2,West.4,after,129,1159,in_scope
+DC-21/4/afterT,1,Maple Clock,after,12,1000,training
+DC-48/4/beforeT,1,U.S. East,before,12,1000,training
+DC-21/11/before,1,Maple Clock,before,160,2392,in_scope
+DC-70/5/before,1,West.4,before,129,1571,in_scope
+DC-70/6/before,1,West.4,before,149,1787,in_scope
+DC-17/5/afterT,1,Lyon / A,after,12,1000,training
+DC-70/11/beforeT,1,West.4,before,12,1000,training
+DC-70/9/beforeT,1,West.4,before,12,1000,training
+DC-70/8/before,2,West.4,before,109,1201,in_scope
+DC-17/2/after,2,Lyon / A,after,146,1462,in_scope
+DC-21/1/after,2,Maple Clock,after,120,1080,in_scope
+DC-21/8/afterT,1,Maple Clock,after,12,1000,training
+DC-17/11/beforeT,1,Lyon / A,before,12,1000,training
+DC-70/1/afterT,1,West.4,after,12,1000,training

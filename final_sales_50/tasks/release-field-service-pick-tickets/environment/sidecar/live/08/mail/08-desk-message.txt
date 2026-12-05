@@ -1,0 +1,5 @@
+From: J. Evans, account operations
+To: account shift
+Subject: Release lot-level service commitments / revision 8
+
+The original seal check closed, but two pieces were scrapped.

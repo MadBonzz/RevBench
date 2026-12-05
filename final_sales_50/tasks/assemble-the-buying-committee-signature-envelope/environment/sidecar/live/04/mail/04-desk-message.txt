@@ -1,0 +1,5 @@
+From: J. Evans, account operations
+To: account shift
+Subject: Assemble a buying committee’s signature envelopes / revision 4
+
+The East buyer changed delegated spending limits after a promotion.
