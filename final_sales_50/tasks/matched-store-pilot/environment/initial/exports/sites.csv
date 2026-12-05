@@ -1,0 +1,15 @@
+store,block,staff_pool,consent
+S-208,zone-0,pool-0,signed
+S-215,zone-0,pool-1,signed
+S-222,zone-0,pool-2,signed
+S-229,zone-0,pool-0,signed
+S-236,zone-1,pool-1,signed
+S-243,zone-1,pool-2,signed
+S-250,zone-1,pool-0,signed
+S-257,zone-1,pool-1,signed
+S-264,zone-2,pool-2,signed
+S-271,zone-2,pool-0,signed
+S-278,zone-2,pool-1,signed
+S-285,zone-2,pool-2,signed
+S-292,zone-3,pool-0,declined
+S-299,zone-3,pool-1,signed

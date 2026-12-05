@@ -1,0 +1,401 @@
+event,revision,sign,tenant,probe,start_local,end_local,class,status
+AL-110w,02,yes, Merid:Q,west,937,946,production,failed
+AL-206wQA,1,yes,Opal.k,west,617,667,test,failed
+AL-002e,02,yes, KITE-east,east,212,231,production,failed
+AL-213w,02,yes, Opal.k,west,1196,1210,production,failed
+AL-100e,02,yes, Merid:Q,east,52,68,production,failed
+AL-212e,3,no,Opal.k,east,1054,1164,production,failed
+AL-013e,02,yes, KITE-east,east,1125,1142,production,failed
+AL-408w,02,yes, Pine88,west,787,802,production,failed
+AL-412w,3,no,Pine88,west,1127,1237,production,failed
+AL-204w,1,yes,Opal.k,west,446,478,production,failed
+AL-412w,02,yes, Pine88,west,1127,1146,production,failed
+AL-406e,1,yes,Pine88,east,562,590,production,failed
+AL-009e,02,yes, KITE-east,east,793,812,production,failed
+AL-110w,1,yes,Merid:Q,west,931,954,production,failed
+AL-201w,02,yes, Opal.k,west,198,217,production,failed
+AL-009w,3,no,KITE-east,west,850,960,production,failed
+AL-103e,02,yes, Merid:Q,east,301,309,production,failed
+AL-100wQA,1,yes,Merid:Q,west,117,167,test,failed
+AL-204w,02,yes, Opal.k,west,452,470,production,failed
+AL-001w,02,yes, KITE-east,west,192,206,production,failed
+AL-405e,1,yes,Pine88,east,479,506,production,failed
+AL-014w,02,yes, KITE-east,west,1266,1284,production,failed
+AL-012e,1,yes,KITE-east,east,1036,1067,production,failed
+AL-113e,1,yes,Merid:Q,east,1125,1151,production,failed
+AL-412w,1,yes,Pine88,west,1121,1154,production,failed
+AL-104w,1,yes,Merid:Q,west,443,465,production,failed
+AL-109w,02,yes, Merid:Q,west,858,872,production,failed
+AL-306e,02,yes, Lake..,east,562,574,production,failed
+AL-411w,02,yes, Pine88,west,1047,1062,production,failed
+AL-307e,1,yes,Lake..,east,639,666,production,failed
+AL-403w,1,yes,Pine88,west,378,402,production,failed
+AL-000w,3,no,KITE-east,west,107,217,production,failed
+AL-103e,3,no,Merid:Q,east,301,411,production,failed
+AL-310w,1,yes,Lake..,west,945,973,production,failed
+AL-300e,02,yes, Lake..,east,64,81,production,failed
+AL-409e,02,yes, Pine88,east,817,833,production,failed
+AL-203e,02,yes, Opal.k,east,307,316,production,failed
+AL-400w,02,yes, Pine88,west,135,149,production,failed
+AL-005w,02,yes, KITE-east,west,517,533,production,failed
+AL-208e,1,yes,Opal.k,east,716,741,production,failed
+AL-203wQA,1,yes,Opal.k,west,373,423,test,failed
+AL-101e,1,yes,Merid:Q,east,129,157,production,failed
+AL-410e,1,yes,Pine88,east,894,915,production,failed
+AL-005e,1,yes,KITE-east,east,455,485,production,failed
+AL-305e,02,yes, Lake..,east,479,497,production,failed
+AL-112w,1,yes,Merid:Q,west,1099,1132,production,failed
+AL-309w,3,no,Lake..,west,872,982,production,failed
+AL-009e,3,no,KITE-east,east,793,903,production,failed
+AL-312wQA,1,yes,Lake..,west,1119,1169,test,failed
+AL-212w,1,yes,Opal.k,west,1109,1142,production,failed
+AL-407e,1,yes,Pine88,east,645,668,production,failed
+AL-406e,02,yes, Pine88,east,568,582,production,failed
+AL-406eQA,1,yes,Pine88,east,568,618,test,failed
+AL-308e,1,yes,Lake..,east,722,745,production,failed
+AL-409eQA,1,yes,Pine88,east,817,867,test,failed
+AL-101w,02,yes, Merid:Q,west,196,210,production,failed
+AL-209e,3,no,Opal.k,east,805,915,production,failed
+AL-006e,02,yes, KITE-east,east,544,556,production,failed
+AL-313w,02,yes, Lake..,west,1203,1216,production,failed
+AL-008w,1,yes,KITE-east,west,764,792,production,failed
+AL-100w,02,yes, Merid:Q,west,117,133,production,failed
+AL-105e,1,yes,Merid:Q,east,461,490,production,failed
+AL-409w,1,yes,Pine88,west,875,905,production,failed
+AL-012w,1,yes,KITE-east,west,1091,1122,production,failed
+AL-201w,1,yes,Opal.k,west,192,225,production,failed
+AL-301w,02,yes, Lake..,west,212,220,production,failed
+AL-011w,02,yes, KITE-east,west,1017,1025,production,failed
+AL-006e,1,yes,KITE-east,east,538,564,production,failed
+AL-403e,1,yes,Pine88,east,313,337,production,failed
+AL-113e,02,yes, Merid:Q,east,1131,1143,production,failed
+AL-400e,02,yes, Pine88,east,70,84,production,failed
+AL-103wQA,1,yes,Merid:Q,west,358,408,test,failed
+AL-111w,02,yes, Merid:Q,west,1028,1044,production,failed
+AL-312w,3,no,Lake..,west,1119,1229,production,failed
+AL-309eQA,1,yes,Lake..,east,811,861,test,failed
+AL-003w,02,yes, KITE-east,west,352,366,production,failed
+AL-213e,02,yes, Opal.k,east,1137,1151,production,failed
+AL-009wQA,1,yes,KITE-east,west,850,900,test,failed
+AL-308w,1,yes,Lake..,west,785,808,production,failed
+AL-107e,1,yes,Merid:Q,east,627,650,production,failed
+AL-203eQA,1,yes,Opal.k,east,307,357,test,failed
+AL-407w,02,yes, Pine88,west,706,715,production,failed
+AL-302w,1,yes,Lake..,west,290,323,production,failed
+AL-409w,3,no,Pine88,west,881,991,production,failed
+AL-312w,1,yes,Lake..,west,1113,1145,production,failed
+AL-400w,1,yes,Pine88,west,129,157,production,failed
+AL-010w,1,yes,KITE-east,west,930,953,production,failed
+AL-308w,02,yes, Lake..,west,791,800,production,failed
+AL-002e,1,yes,KITE-east,east,206,239,production,failed
+AL-004w,1,yes,KITE-east,west,425,448,production,failed
+AL-112w,3,no,Merid:Q,west,1105,1215,production,failed
+AL-102w,02,yes, Merid:Q,west,282,289,production,failed
+AL-200w,02,yes, Opal.k,west,112,126,production,failed
+AL-210w,1,yes,Opal.k,west,935,965,production,failed
+AL-214e,02,yes, Opal.k,east,1220,1228,production,failed
+AL-000eQA,1,yes,KITE-east,east,46,96,test,failed
+AL-101w,1,yes,Merid:Q,west,190,218,production,failed
+AL-306e,1,yes,Lake..,east,556,582,production,failed
+AL-303w,3,no,Lake..,west,374,484,production,failed
+AL-012wQA,1,yes,KITE-east,west,1097,1147,test,failed
+AL-207e,1,yes,Opal.k,east,633,660,production,failed
+AL-104e,1,yes,Merid:Q,east,378,400,production,failed
+AL-112eQA,1,yes,Merid:Q,east,1048,1098,test,failed
+AL-103eQA,1,yes,Merid:Q,east,301,351,test,failed
+AL-209eQA,1,yes,Opal.k,east,805,855,test,failed
+AL-111e,1,yes,Merid:Q,east,959,989,production,failed
+AL-300w,1,yes,Lake..,west,123,154,production,failed
+AL-100eQA,1,yes,Merid:Q,east,52,102,test,failed
+AL-210e,1,yes,Opal.k,east,882,912,production,failed
+AL-009e,1,yes,KITE-east,east,787,820,production,failed
+AL-114e,02,yes, Merid:Q,east,1214,1233,production,failed
+AL-206e,3,no,Opal.k,east,556,666,production,failed
+AL-402e,02,yes, Pine88,east,236,246,production,failed
+AL-311w,02,yes, Lake..,west,1033,1047,production,failed
+AL-109wQA,1,yes,Merid:Q,west,858,908,test,failed
+AL-204e,02,yes, Opal.k,east,390,408,production,failed
+AL-006w,1,yes,KITE-east,west,603,629,production,failed
+AL-207w,1,yes,Opal.k,west,699,726,production,failed
+AL-202w,1,yes,Opal.k,west,277,309,production,failed
+AL-306wQA,1,yes,Lake..,west,619,669,test,failed
+AL-309e,3,no,Lake..,east,811,921,production,failed
+AL-206w,3,no,Opal.k,west,617,727,production,failed
+AL-004e,1,yes,KITE-east,east,372,395,production,failed
+AL-203w,1,yes,Opal.k,west,367,390,production,failed
+AL-313e,1,yes,Lake..,east,1137,1164,production,failed
+AL-413e,1,yes,Pine88,east,1143,1173,production,failed
+AL-014e,02,yes, KITE-east,east,1208,1226,production,failed
+AL-414w,02,yes, Pine88,west,1294,1302,production,failed
+AL-000w,1,yes,KITE-east,west,101,124,production,failed
+AL-214e,1,yes,Opal.k,east,1214,1236,production,failed
+AL-206w,1,yes,Opal.k,west,611,636,production,failed
+AL-112wQA,1,yes,Merid:Q,west,1105,1155,test,failed
+AL-103w,3,no,Merid:Q,west,358,468,production,failed
+AL-300e,3,no,Lake..,east,64,174,production,failed
+AL-402w,1,yes,Pine88,west,289,313,production,failed
+AL-009eQA,1,yes,KITE-east,east,793,843,test,failed
+AL-112e,02,yes, Merid:Q,east,1048,1067,production,failed
+AL-411e,02,yes, Pine88,east,983,998,production,failed
+AL-108e,02,yes, Merid:Q,east,716,731,production,failed
+AL-001e,1,yes,KITE-east,east,123,151,production,failed
+AL-007w,02,yes, KITE-east,west,686,703,production,failed
+AL-400e,3,no,Pine88,east,70,180,production,failed
+AL-314e,1,yes,Lake..,east,1220,1244,production,failed
+AL-003eQA,1,yes,KITE-east,east,295,345,test,failed
+AL-413e,02,yes, Pine88,east,1149,1165,production,failed
+AL-105w,02,yes, Merid:Q,west,521,536,production,failed
+AL-300w,3,no,Lake..,west,129,239,production,failed
+AL-306eQA,1,yes,Lake..,east,562,612,test,failed
+AL-011w,1,yes,KITE-east,west,1011,1033,production,failed
+AL-300e,1,yes,Lake..,east,58,89,production,failed
+AL-406w,1,yes,Pine88,west,620,648,production,failed
+AL-407w,1,yes,Pine88,west,700,723,production,failed
+AL-000e,02,yes, KITE-east,east,46,55,production,failed
+AL-002w,1,yes,KITE-east,west,267,300,production,failed
+AL-410w,1,yes,Pine88,west,947,968,production,failed
+AL-007e,1,yes,KITE-east,east,621,652,production,failed
+AL-107w,1,yes,Merid:Q,west,690,713,production,failed
+AL-414e,02,yes, Pine88,east,1232,1240,production,failed
+AL-106w,02,yes, Merid:Q,west,604,621,production,failed
+AL-403w,02,yes, Pine88,west,384,394,production,failed
+AL-403wQA,1,yes,Pine88,west,384,434,test,failed
+AL-212e,1,yes,Opal.k,east,1048,1081,production,failed
+AL-208e,02,yes, Opal.k,east,722,733,production,failed
+AL-013e,1,yes,KITE-east,east,1119,1150,production,failed
+AL-300wQA,1,yes,Lake..,west,129,179,test,failed
+AL-403eQA,1,yes,Pine88,east,319,369,test,failed
+AL-313w,1,yes,Lake..,west,1197,1224,production,failed
+AL-004e,02,yes, KITE-east,east,378,387,production,failed
+AL-205w,02,yes, Opal.k,west,531,539,production,failed
+AL-212wQA,1,yes,Opal.k,west,1115,1165,test,failed
+AL-301w,1,yes,Lake..,west,206,228,production,failed
+AL-212e,02,yes, Opal.k,east,1054,1073,production,failed
+AL-109e,02,yes, Merid:Q,east,799,813,production,failed
+AL-303wQA,1,yes,Lake..,west,374,424,test,failed
+AL-002w,02,yes, KITE-east,west,273,292,production,failed
+AL-409w,02,yes, Pine88,west,881,897,production,failed
+AL-412e,3,no,Pine88,east,1066,1176,production,failed
+AL-401e,02,yes, Pine88,east,153,169,production,failed
+AL-114w,02,yes, Merid:Q,west,1279,1298,production,failed
+AL-301e,1,yes,Lake..,east,141,163,production,failed
+AL-108e,1,yes,Merid:Q,east,710,739,production,failed
+AL-309e,02,yes, Lake..,east,811,827,production,failed
+AL-409e,1,yes,Pine88,east,811,841,production,failed
+AL-202w,02,yes, Opal.k,west,283,301,production,failed
+AL-106w,3,no,Merid:Q,west,604,714,production,failed
+AL-404e,1,yes,Pine88,east,396,426,production,failed
+AL-412wQA,1,yes,Pine88,west,1127,1177,test,failed
+AL-011e,02,yes, KITE-east,east,959,967,production,failed
+AL-000wQA,1,yes,KITE-east,west,107,157,test,failed
+AL-210e,02,yes, Opal.k,east,888,904,production,failed
+AL-214w,02,yes, Opal.k,west,1278,1286,production,failed
+AL-312e,1,yes,Lake..,east,1054,1086,production,failed
+AL-212eQA,1,yes,Opal.k,east,1054,1104,test,failed
+AL-012e,02,yes, KITE-east,east,1042,1059,production,failed
+AL-209w,02,yes, Opal.k,west,861,879,production,failed
+AL-106w,1,yes,Merid:Q,west,598,629,production,failed
+AL-401e,1,yes,Pine88,east,147,177,production,failed
+AL-300w,02,yes, Lake..,west,129,146,production,failed
+AL-305w,02,yes, Lake..,west,542,560,production,failed
+AL-010e,02,yes, KITE-east,east,876,885,production,failed
+AL-402w,02,yes, Pine88,west,295,305,production,failed
+AL-314e,02,yes, Lake..,east,1226,1236,production,failed
+AL-201e,1,yes,Opal.k,east,135,168,production,failed
+AL-105w,1,yes,Merid:Q,west,515,544,production,failed
+AL-106e,3,no,Merid:Q,east,550,660,production,failed
+AL-012eQA,1,yes,KITE-east,east,1042,1092,test,failed
+AL-107e,02,yes, Merid:Q,east,633,642,production,failed
+AL-211w,02,yes, Opal.k,west,1030,1043,production,failed
+AL-012e,3,no,KITE-east,east,1042,1152,production,failed
+AL-414e,1,yes,Pine88,east,1226,1248,production,failed
+AL-103w,02,yes, Merid:Q,west,358,366,production,failed
+AL-302e,02,yes, Lake..,east,230,249,production,failed
+AL-109e,1,yes,Merid:Q,east,793,821,production,failed
+AL-403w,3,no,Pine88,west,384,494,production,failed
+AL-303e,1,yes,Lake..,east,307,335,production,failed
+AL-310e,1,yes,Lake..,east,888,916,production,failed
+AL-003e,1,yes,KITE-east,east,289,317,production,failed
+AL-312w,02,yes, Lake..,west,1119,1137,production,failed
+AL-313e,02,yes, Lake..,east,1143,1156,production,failed
+AL-411e,1,yes,Pine88,east,977,1006,production,failed
+AL-407e,02,yes, Pine88,east,651,660,production,failed
+AL-207w,02,yes, Opal.k,west,705,718,production,failed
+AL-200wQA,1,yes,Opal.k,west,112,162,test,failed
+AL-013w,1,yes,KITE-east,west,1174,1205,production,failed
+AL-404e,02,yes, Pine88,east,402,418,production,failed
+AL-204e,1,yes,Opal.k,east,384,416,production,failed
+AL-208w,1,yes,Opal.k,west,773,798,production,failed
+AL-006w,3,no,KITE-east,west,609,719,production,failed
+AL-306w,3,no,Lake..,west,619,729,production,failed
+AL-406w,02,yes, Pine88,west,626,640,production,failed
+AL-006eQA,1,yes,KITE-east,east,544,594,test,failed
+AL-310e,02,yes, Lake..,east,894,908,production,failed
+AL-102e,1,yes,Merid:Q,east,212,233,production,failed
+AL-413w,1,yes,Pine88,west,1200,1230,production,failed
+AL-306w,1,yes,Lake..,west,613,639,production,failed
+AL-408e,02,yes, Pine88,east,734,749,production,failed
+AL-312e,3,no,Lake..,east,1060,1170,production,failed
+AL-310w,02,yes, Lake..,west,951,965,production,failed
+AL-110e,1,yes,Merid:Q,east,876,899,production,failed
+AL-303w,1,yes,Lake..,west,368,396,production,failed
+AL-110e,02,yes, Merid:Q,east,882,891,production,failed
+AL-209w,3,no,Opal.k,west,861,971,production,failed
+AL-009w,02,yes, KITE-east,west,850,869,production,failed
+AL-307w,02,yes, Lake..,west,707,720,production,failed
+AL-307w,1,yes,Lake..,west,701,728,production,failed
+AL-314w,1,yes,Lake..,west,1281,1305,production,failed
+AL-111w,1,yes,Merid:Q,west,1022,1052,production,failed
+AL-401w,1,yes,Pine88,west,205,235,production,failed
+AL-106e,02,yes, Merid:Q,east,550,567,production,failed
+AL-405e,02,yes, Pine88,east,485,498,production,failed
+AL-001w,1,yes,KITE-east,west,186,214,production,failed
+AL-304e,02,yes, Lake..,east,396,412,production,failed
+AL-404w,1,yes,Pine88,west,459,489,production,failed
+AL-205w,1,yes,Opal.k,west,525,547,production,failed
+AL-300eQA,1,yes,Lake..,east,64,114,test,failed
+AL-311e,1,yes,Lake..,east,971,999,production,failed
+AL-114w,1,yes,Merid:Q,west,1273,1306,production,failed
+AL-409wQA,1,yes,Pine88,west,881,931,test,failed
+AL-108w,02,yes, Merid:Q,west,771,786,production,failed
+AL-113w,02,yes, Merid:Q,west,1190,1202,production,failed
+AL-309wQA,1,yes,Lake..,west,872,922,test,failed
+AL-209wQA,1,yes,Opal.k,west,861,911,test,failed
+AL-106e,1,yes,Merid:Q,east,544,575,production,failed
+AL-205e,02,yes, Opal.k,east,473,481,production,failed
+AL-306w,02,yes, Lake..,west,619,631,production,failed
+AL-200e,02,yes, Opal.k,east,58,72,production,failed
+AL-311w,1,yes,Lake..,west,1027,1055,production,failed
+AL-103e,1,yes,Merid:Q,east,295,317,production,failed
+AL-306e,3,no,Lake..,east,562,672,production,failed
+AL-209e,1,yes,Opal.k,east,799,831,production,failed
+AL-104e,02,yes, Merid:Q,east,384,392,production,failed
+AL-109w,1,yes,Merid:Q,west,852,880,production,failed
+AL-008e,02,yes, KITE-east,east,710,724,production,failed
+AL-200w,3,no,Opal.k,west,112,222,production,failed
+AL-206e,1,yes,Opal.k,east,550,575,production,failed
+AL-403e,3,no,Pine88,east,319,429,production,failed
+AL-410e,02,yes, Pine88,east,900,907,production,failed
+AL-114e,1,yes,Merid:Q,east,1208,1241,production,failed
+AL-200e,3,no,Opal.k,east,58,168,production,failed
+AL-005w,1,yes,KITE-east,west,511,541,production,failed
+AL-312eQA,1,yes,Lake..,east,1060,1110,test,failed
+AL-206eQA,1,yes,Opal.k,east,556,606,test,failed
+AL-108w,1,yes,Merid:Q,west,765,794,production,failed
+AL-102w,1,yes,Merid:Q,west,276,297,production,failed
+AL-307e,02,yes, Lake..,east,645,658,production,failed
+AL-405w,02,yes, Pine88,west,538,551,production,failed
+AL-213e,1,yes,Opal.k,east,1131,1159,production,failed
+AL-003e,3,no,KITE-east,east,295,405,production,failed
+AL-010w,02,yes, KITE-east,west,936,945,production,failed
+AL-408e,1,yes,Pine88,east,728,757,production,failed
+AL-406wQA,1,yes,Pine88,west,626,676,test,failed
+AL-305w,1,yes,Lake..,west,536,568,production,failed
+AL-106eQA,1,yes,Merid:Q,east,550,600,test,failed
+AL-109eQA,1,yes,Merid:Q,east,799,849,test,failed
+AL-304e,1,yes,Lake..,east,390,420,production,failed
+AL-103w,1,yes,Merid:Q,west,352,374,production,failed
+AL-202e,02,yes, Opal.k,east,224,242,production,failed
+AL-012w,02,yes, KITE-east,west,1097,1114,production,failed
+AL-000e,3,no,KITE-east,east,46,156,production,failed
+AL-007w,1,yes,KITE-east,west,680,711,production,failed
+AL-401w,02,yes, Pine88,west,211,227,production,failed
+AL-409e,3,no,Pine88,east,817,927,production,failed
+AL-302e,1,yes,Lake..,east,224,257,production,failed
+AL-404w,02,yes, Pine88,west,465,481,production,failed
+AL-014e,1,yes,KITE-east,east,1202,1234,production,failed
+AL-004w,02,yes, KITE-east,west,431,440,production,failed
+AL-302w,02,yes, Lake..,west,296,315,production,failed
+AL-403e,02,yes, Pine88,east,319,329,production,failed
+AL-202e,1,yes,Opal.k,east,218,250,production,failed
+AL-303eQA,1,yes,Lake..,east,313,363,test,failed
+AL-100e,3,no,Merid:Q,east,52,162,production,failed
+AL-400wQA,1,yes,Pine88,west,135,185,test,failed
+AL-305e,1,yes,Lake..,east,473,505,production,failed
+AL-412e,1,yes,Pine88,east,1060,1093,production,failed
+AL-412eQA,1,yes,Pine88,east,1066,1116,test,failed
+AL-211w,1,yes,Opal.k,west,1024,1051,production,failed
+AL-200e,1,yes,Opal.k,east,52,80,production,failed
+AL-304w,1,yes,Lake..,west,450,480,production,failed
+AL-008w,02,yes, KITE-east,west,770,784,production,failed
+AL-211e,1,yes,Opal.k,east,965,992,production,failed
+AL-214w,1,yes,Opal.k,west,1272,1294,production,failed
+AL-006e,3,no,KITE-east,east,544,654,production,failed
+AL-303w,02,yes, Lake..,west,374,388,production,failed
+AL-209e,02,yes, Opal.k,east,805,823,production,failed
+AL-311e,02,yes, Lake..,east,977,991,production,failed
+AL-112e,3,no,Merid:Q,east,1048,1158,production,failed
+AL-400w,3,no,Pine88,west,135,245,production,failed
+AL-007e,02,yes, KITE-east,east,627,644,production,failed
+AL-200w,1,yes,Opal.k,west,106,134,production,failed
+AL-100e,1,yes,Merid:Q,east,46,76,production,failed
+AL-405w,1,yes,Pine88,west,532,559,production,failed
+AL-200eQA,1,yes,Opal.k,east,58,108,test,failed
+AL-213w,1,yes,Opal.k,west,1190,1218,production,failed
+AL-001e,02,yes, KITE-east,east,129,143,production,failed
+AL-203w,02,yes, Opal.k,west,373,382,production,failed
+AL-109w,3,no,Merid:Q,west,858,968,production,failed
+AL-207e,02,yes, Opal.k,east,639,652,production,failed
+AL-011e,1,yes,KITE-east,east,953,975,production,failed
+AL-112w,02,yes, Merid:Q,west,1105,1124,production,failed
+AL-400e,1,yes,Pine88,east,64,92,production,failed
+AL-113w,1,yes,Merid:Q,west,1184,1210,production,failed
+AL-003e,02,yes, KITE-east,east,295,309,production,failed
+AL-105e,02,yes, Merid:Q,east,467,482,production,failed
+AL-208w,02,yes, Opal.k,west,779,790,production,failed
+AL-003wQA,1,yes,KITE-east,west,352,402,test,failed
+AL-206w,02,yes, Opal.k,west,617,628,production,failed
+AL-209w,1,yes,Opal.k,west,855,887,production,failed
+AL-013w,02,yes, KITE-east,west,1180,1197,production,failed
+AL-303e,3,no,Lake..,east,313,423,production,failed
+AL-411w,1,yes,Pine88,west,1041,1070,production,failed
+AL-303e,02,yes, Lake..,east,313,327,production,failed
+AL-413w,02,yes, Pine88,west,1206,1222,production,failed
+AL-203w,3,no,Opal.k,west,373,483,production,failed
+AL-309w,1,yes,Lake..,west,866,896,production,failed
+AL-102e,02,yes, Merid:Q,east,218,225,production,failed
+AL-111e,02,yes, Merid:Q,east,965,981,production,failed
+AL-210w,02,yes, Opal.k,west,941,957,production,failed
+AL-009w,1,yes,KITE-east,west,844,877,production,failed
+AL-309w,02,yes, Lake..,west,872,888,production,failed
+AL-406e,3,no,Pine88,east,568,678,production,failed
+AL-100w,1,yes,Merid:Q,west,111,141,production,failed
+AL-312e,02,yes, Lake..,east,1060,1078,production,failed
+AL-408w,1,yes,Pine88,west,781,810,production,failed
+AL-101e,02,yes, Merid:Q,east,135,149,production,failed
+AL-008e,1,yes,KITE-east,east,704,732,production,failed
+AL-410w,02,yes, Pine88,west,953,960,production,failed
+AL-205e,1,yes,Opal.k,east,467,489,production,failed
+AL-412e,02,yes, Pine88,east,1066,1085,production,failed
+AL-000w,02,yes, KITE-east,west,107,116,production,failed
+AL-308e,02,yes, Lake..,east,728,737,production,failed
+AL-309e,1,yes,Lake..,east,805,835,production,failed
+AL-201e,02,yes, Opal.k,east,141,160,production,failed
+AL-212w,02,yes, Opal.k,west,1115,1134,production,failed
+AL-000e,1,yes,KITE-east,east,40,63,production,failed
+AL-014w,1,yes,KITE-east,west,1260,1292,production,failed
+AL-003w,3,no,KITE-east,west,352,462,production,failed
+AL-104w,02,yes, Merid:Q,west,449,457,production,failed
+AL-304w,02,yes, Lake..,west,456,472,production,failed
+AL-106wQA,1,yes,Merid:Q,west,604,654,test,failed
+AL-301e,02,yes, Lake..,east,147,155,production,failed
+AL-212w,3,no,Opal.k,west,1115,1225,production,failed
+AL-107w,02,yes, Merid:Q,west,696,705,production,failed
+AL-402e,1,yes,Pine88,east,230,254,production,failed
+AL-206e,02,yes, Opal.k,east,556,567,production,failed
+AL-010e,1,yes,KITE-east,east,870,893,production,failed
+AL-406w,3,no,Pine88,west,626,736,production,failed
+AL-012w,3,no,KITE-east,west,1097,1207,production,failed
+AL-112e,1,yes,Merid:Q,east,1042,1075,production,failed
+AL-100w,3,no,Merid:Q,west,117,227,production,failed
+AL-005e,02,yes, KITE-east,east,461,477,production,failed
+AL-006wQA,1,yes,KITE-east,west,609,659,test,failed
+AL-006w,02,yes, KITE-east,west,609,621,production,failed
+AL-314w,02,yes, Lake..,west,1287,1297,production,failed
+AL-400eQA,1,yes,Pine88,east,70,120,test,failed
+AL-414w,1,yes,Pine88,west,1288,1310,production,failed
+AL-109e,3,no,Merid:Q,east,799,909,production,failed
+AL-211e,02,yes, Opal.k,east,971,984,production,failed
+AL-203e,1,yes,Opal.k,east,301,324,production,failed
+AL-203e,3,no,Opal.k,east,307,417,production,failed
+AL-003w,1,yes,KITE-east,west,346,374,production,failed

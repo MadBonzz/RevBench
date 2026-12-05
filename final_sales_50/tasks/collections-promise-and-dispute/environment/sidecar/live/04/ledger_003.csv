@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,invoice_day,face_usd,remittance_usd,bank_status,case_status,promise_day
+04-02581,1,ISSUED, 000431,AT-0401,24,2000,2100,matched,clear,69
+04-02336,01,ISSUED,COPP / 74,AT-0401,33,900,900,unapplied,clear,59
+04-02490,1,ISSUED,000432,AT-0401,15,2100,0,matched,promised,72
+04-02840,01,ISSUED,BIRC / 71,RX-0402,49,2700,1350,unapplied,clear,66
+04-02840,4,DRAFT,000431,RX-0402,49,2000,1350,unapplied,clear,66
+04-02581,02,ISSUED, BIRC / 71,AT-0401,24,2400,2100,matched,clear,69
+04-02490,2,ISSUED,000432,AT-0401,15,2100,0,matched,disputed,72
+04-02665,02,VOID,BIRC / 71,AT-0401,31,1600,1700,matched,clear,74
+04-02665,1,ISSUED,000431,AT-0401,31,1600,1700,matched,clear,74
+04-02336,02,ISSUED,COPP / 74,AT-0401,33,900,1400,unapplied,clear,59
+04-02665,1,ISSUED, 000431,AT-0401,31,1600,1700,matched,clear,74
+04-02833,01,ISSUED,COPP / 74,AT-0401,55,3400,1700,matched,disputed,56

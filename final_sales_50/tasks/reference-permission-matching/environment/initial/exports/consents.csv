@@ -1,0 +1,13 @@
+ref,edition,call,quote,expires
+R-A,1,yes,named,2027-04-01
+R-C,1,yes,named,2027-04-01
+R-D,1,yes,named,2027-04-01
+R-G,1,yes,named,2027-04-01
+R-H,1,yes,named,2027-04-01
+R-J,1,yes,named,2027-04-01
+R-A,2,yes,named,2027-04-01
+R-C,2,yes,private,2027-04-01
+R-D,2,yes,named,2027-04-01
+R-G,2,yes,private,2027-02-28
+R-H,2,no,named,2027-04-01
+R-J,2,yes,private,2027-04-01

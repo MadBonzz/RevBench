@@ -1,0 +1,9 @@
+tenant,account,plan,escalation_min,service_fee_cents
+T-81,AC-218,plus,20,900000
+T-82,AC-319,base,21,923500
+T-83,AC-218,plus,22,947000
+T-84,AC-407,base,23,970500
+T-85,AC-521,plus,24,994000
+T-86,AC-679,base,25,1017500
+T-87,AC-407,plus,26,1041000
+T-88,AC-890,base,27,1064500

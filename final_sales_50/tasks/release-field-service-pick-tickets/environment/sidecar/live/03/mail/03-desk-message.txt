@@ -1,0 +1,5 @@
+From: A. Ibrahim, regional sales
+To: account shift
+Subject: Release lot-level service commitments / revision 3
+
+The buyer moved its dock slot before the second P lot clears receiving. Reassign any stranded picks.

@@ -1,0 +1,91 @@
+record_uid,revision,signature_status,party_ref,product_ref,left_profile,right_profile,source,proof_state
+12-02301,3,DRAFT, 001231,AT-1201,P00,P13,signed_crosswalk,verified
+12-02350,01,ISSUED,MERI / 72,AT-1201,P05,P06,signed_crosswalk,verified
+12-02476,1,ISSUED,001234,AT-1201,P04,P06,signed_crosswalk,pending
+12-02588,01,ISSUED,COPP / 74,AT-1201,P03,P04,signed_crosswalk,verified
+12-02308,1,ISSUED,001234,AT-1201,P04,P05,signed_crosswalk,verified
+12-02623,01,ISSUED, CEDA / 73,RX-1202,P19,P17,fuzzy_match,verified
+12-02525,1,ISSUED,001231,AT-1201,P09,P11,signed_crosswalk,verified
+12-02539,02,ISSUED,CEDA / 73,QZ-1203,P17,P19,signed_crosswalk,pending
+12-02455,2,DRAFT,001233,QZ-1203,P19,P06,signed_crosswalk,verified
+12-02658,02,ISSUED,MERI / 72,RX-1202,P12,P13,signed_crosswalk,pending
+12-02378,1,ISSUED, 001232,AT-1201,P21,P22,signed_crosswalk,verified
+12-02413,01,ISSUED,BIRC / 71,AT-1201,P18,P19,signed_crosswalk,verified
+12-02553,1,ISSUED,001231,QZ-1203,P02,P00,signed_crosswalk,pending
+12-02469,01,ISSUED,BIRC / 71,QZ-1203,P00,P02,signed_crosswalk,pending
+12-02539,1,ISSUED,001233,QZ-1203,P17,P05,signed_crosswalk,pending
+12-02595,01,ISSUED, CEDA / 73,RX-1202,P03,P01,fuzzy_match,pending
+12-02357,1,ISSUED,001231,AT-1201,P09,P10,signed_crosswalk,verified
+12-02777,02,ISSUED,BIRC / 71,RX-1202,P11,P08,signed_crosswalk,pending
+12-02609,1,ISSUED,001231,RX-1202,P11,P09,signed_crosswalk,verified
+12-02770,01,ISSUED,MERI / 72,AT-1201,P07,P04,signed_crosswalk,pending
+12-02574,1,ISSUED, 001232,QZ-1203,P14,P12,fuzzy_match,pending
+12-02756,01,ISSUED,COPP / 74,RX-1202,P22,P23,signed_crosswalk,verified
+12-02581,1,ISSUED,001231,AT-1201,P18,P16,fuzzy_match,verified
+12-02420,01,ISSUED,COPP / 74,AT-1201,P11,P23,signed_crosswalk,verified
+12-02700,1,ISSUED,001234,QZ-1203,P13,P14,signed_crosswalk,pending
+12-02399,01,ISSUED, CEDA / 73,AT-1201,P10,P11,signed_crosswalk,verified
+12-02595,1,ISSUED,001233,RX-1202,P03,P01,fuzzy_match,pending
+12-02371,01,ISSUED,CEDA / 73,AT-1201,P17,P18,signed_crosswalk,verified
+12-02602,1,VOID,001232,AT-1201,P07,P05,signed_crosswalk,verified
+12-02693,01,VOID,BIRC / 71,RX-1202,P09,P10,signed_crosswalk,verified
+12-02343,1,ISSUED, 001233,AT-1201,P01,P02,signed_crosswalk,verified
+12-02364,01,ISSUED,COPP / 74,AT-1201,P13,P14,signed_crosswalk,verified
+12-02630,1,ISSUED,001232,QZ-1203,P23,P21,signed_crosswalk,verified
+12-02490,01,ISSUED,MERI / 72,RX-1202,P12,P14,fuzzy_match,verified
+12-02434,1,ISSUED,001232,AT-1201,P07,P04,signed_crosswalk,pending
+12-02322,01,ISSUED, MERI / 72,AT-1201,P12,P13,signed_crosswalk,verified
+12-02644,1,ISSUED,001234,QZ-1203,P04,P05,fuzzy_match,pending
+12-02301,02,ISSUED,BIRC / 71,AT-1201,P00,P01,signed_crosswalk,verified
+12-02560,1,ISSUED,001234,AT-1201,P06,P04,signed_crosswalk,verified
+12-02672,01,ISSUED,COPP / 74,QZ-1203,P20,P21,fuzzy_match,verified
+12-02616,1,ISSUED, 001234,RX-1202,P15,P13,signed_crosswalk,verified
+12-02497,01,ISSUED,BIRC / 71,AT-1201,P16,P18,fuzzy_match,verified
+12-02609,2,DRAFT,001231,RX-1202,P22,P09,signed_crosswalk,verified
+12-02658,01,ISSUED,MERI / 72,RX-1202,P12,P13,fuzzy_match,pending
+12-02427,1,ISSUED,001233,QZ-1203,P03,P00,signed_crosswalk,verified
+12-02399,01,ISSUED, CEDA / 73,AT-1201,P10,P11,signed_crosswalk,verified
+12-02378,2,DRAFT,001232,AT-1201,P21,P10,signed_crosswalk,verified
+12-02791,01,ISSUED,CEDA / 73,RX-1202,P19,P16,signed_crosswalk,pending
+12-02315,1,ISSUED,001233,AT-1201,P08,P09,signed_crosswalk,verified
+12-02301,01,ISSUED,BIRC / 71,AT-1201,P15,P01,signed_crosswalk,verified
+12-02441,1,ISSUED, 001231,RX-1202,P19,P20,signed_crosswalk,verified
+12-02714,01,ISSUED,MERI / 72,AT-1201,P21,P22,fuzzy_match,verified
+12-02532,1,ISSUED,001231,RX-1202,P19,P20,signed_crosswalk,verified
+12-02301,02,ISSUED,BIRC / 71,AT-1201,P00,P01,signed_crosswalk,verified
+12-02763,2,DRAFT,001233,AT-1201,P03,P14,signed_crosswalk,verified
+12-02784,01,VOID, COPP / 74,AT-1201,P15,P12,fuzzy_match,verified
+12-02511,1,VOID,001233,QZ-1203,P01,P03,signed_crosswalk,verified
+12-02798,01,ISSUED,MERI / 72,QZ-1203,P23,P20,signed_crosswalk,pending
+12-02693,1,VOID,001231,RX-1202,P09,P10,signed_crosswalk,verified
+12-02742,01,ISSUED,MERI / 72,QZ-1203,P14,P15,fuzzy_match,verified
+12-02665,1,ISSUED, 001231,RX-1202,P16,P17,signed_crosswalk,pending
+12-02455,01,ISSUED,CEDA / 73,QZ-1203,P19,P16,signed_crosswalk,verified
+12-02777,1,ISSUED,001231,RX-1202,P22,P08,signed_crosswalk,pending
+12-02483,01,ISSUED,CEDA / 73,RX-1202,P08,P10,fuzzy_match,verified
+12-02763,1,ISSUED,001233,AT-1201,P03,P00,signed_crosswalk,verified
+12-02497,01,ISSUED, BIRC / 71,AT-1201,P16,P18,fuzzy_match,verified
+12-02749,1,ISSUED,001231,RX-1202,P18,P19,signed_crosswalk,verified
+12-02336,01,ISSUED,COPP / 74,AT-1201,P20,P21,signed_crosswalk,verified
+12-02686,2,DRAFT,001232,RX-1202,P19,P06,signed_crosswalk,verified
+12-02707,01,ISSUED,CEDA / 73,QZ-1203,P17,P18,signed_crosswalk,pending
+12-02462,1,ISSUED, 001232,QZ-1203,P23,P20,signed_crosswalk,verified
+12-02406,01,ISSUED,MERI / 72,AT-1201,P14,P15,signed_crosswalk,verified
+12-02791,1,ISSUED,001233,RX-1202,P19,P16,signed_crosswalk,pending
+12-02420,02,VOID,COPP / 74,AT-1201,P22,P23,signed_crosswalk,verified
+12-02546,1,ISSUED,001232,AT-1201,P21,P23,signed_crosswalk,verified
+12-02392,01,ISSUED, COPP / 74,AT-1201,P06,P07,signed_crosswalk,verified
+12-02686,1,ISSUED,001232,RX-1202,P05,P06,signed_crosswalk,verified
+12-02721,01,ISSUED,BIRC / 71,AT-1201,P02,P03,signed_crosswalk,verified
+12-02532,2,DRAFT,001231,RX-1202,P19,P00,signed_crosswalk,verified
+12-02518,01,ISSUED,MERI / 72,RX-1202,P05,P07,fuzzy_match,verified
+12-02735,1,ISSUED, 001233,RX-1202,P10,P11,signed_crosswalk,verified
+12-02329,01,VOID,BIRC / 71,AT-1201,P16,P17,signed_crosswalk,verified
+12-02448,1,ISSUED,001234,RX-1202,P15,P12,signed_crosswalk,pending
+12-02567,01,ISSUED,CEDA / 73,RX-1202,P10,P08,signed_crosswalk,pending
+12-02504,1,ISSUED,001234,RX-1202,P20,P22,signed_crosswalk,verified
+12-02728,01,ISSUED, COPP / 74,RX-1202,P06,P07,signed_crosswalk,verified
+12-02679,1,ISSUED,001233,RX-1202,P01,P02,fuzzy_match,verified
+12-02385,01,ISSUED,BIRC / 71,AT-1201,P02,P03,signed_crosswalk,verified
+12-02651,1,ISSUED,001233,QZ-1203,P08,P09,fuzzy_match,pending
+12-02637,01,ISSUED,BIRC / 71,RX-1202,P00,P01,signed_crosswalk,pending

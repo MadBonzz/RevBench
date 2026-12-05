@@ -1,0 +1,4 @@
+operation,edge,rev,sign,amount_cents,state
+BX-612,RF-720,1,yes,-1800,settled
+BX-612,RF-720,2,yes,-2300,settled
+BX-865,RF-772,1,yes,900,settled

@@ -1,0 +1,4 @@
+feature,commitment
+archive,required
+sso,required
+data_room,preferred

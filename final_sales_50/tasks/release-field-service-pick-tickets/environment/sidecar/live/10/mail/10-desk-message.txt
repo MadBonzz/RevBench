@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Release lot-level service commitments / revision 10
+
+Release warehouse pick tickets with the final receiving count.

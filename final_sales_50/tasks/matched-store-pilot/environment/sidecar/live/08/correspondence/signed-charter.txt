@@ -1,0 +1,1 @@
+Expansion requires at least three clean pairs and mean clean impact above 5000 cents per week. Below three clean pairs extend; otherwise stop.

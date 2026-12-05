@@ -1,0 +1,13 @@
+record_uid,revision,signature_status,party_ref,product_ref,opening_mrr_usd,closing_mrr_usd,origin,term,recognition
+08-02812,2,ISSUED, 000833,AT-0801,350,1000,acquired,base,effective
+08-02854,02,ISSUED,COPP / 74,RX-0802,2100,180,acquired,services,effective
+08-02448,1,ISSUED,000834,RX-0802,800,0,organic,services,effective
+08-02812,03,VOID,CEDA / 73,AT-0801,350,1000,acquired,base,effective
+08-02385,3,ISSUED,000831,QZ-0803,650,1000,organic,base,effective
+08-02868,01,ISSUED, CEDA / 73,AT-0801,650,0,acquired,services,effective
+08-02854,1,ISSUED,000834,RX-0802,2100,180,acquired,base,effective
+08-02812,02,ISSUED,CEDA / 73,AT-0801,350,1000,acquired,base,effective
+08-02448,2,ISSUED,000834,RX-0802,0,0,organic,services,effective
+08-02868,04,DRAFT,CEDA / 73,AT-0801,0,0,acquired,services,effective
+08-02385,2,VOID, 000831,QZ-0803,650,0,organic,base,effective
+08-02861,01,ISSUED,MERI / 72,RX-0802,350,2800,acquired,services,proposed

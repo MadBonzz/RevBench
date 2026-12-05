@@ -1,0 +1,1 @@
+Bank reconciliation: NA's previously booked payment was returned. Effective posted-to-date for NA is $1500. Do not reverse the earned amount.

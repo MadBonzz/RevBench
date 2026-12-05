@@ -1,0 +1,5 @@
+From: M. Rivera, field operations
+To: account shift
+Subject: Release lot-level service commitments / revision 1
+
+The service desk needs ship commitments for five down units.

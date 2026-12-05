@@ -1,0 +1,5 @@
+From: C. Yu, customer programs
+To: account shift
+Subject: Repair a channel storefront / revision 6
+
+A reseller changed the margin floor for premium offers.

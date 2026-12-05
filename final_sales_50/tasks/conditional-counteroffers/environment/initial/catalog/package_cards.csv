@@ -1,0 +1,7 @@
+offer,unit_cents,deposit_pct,financing_days,fixed_fulfilment_cents,minimum_firm_units
+NET-A,3600,15,30,9000,400
+GRW-B,3475,50,0,4500,475
+FIN-C,3730,5,60,6500,400
+BUL-D,3300,40,30,5200,600
+STD-E,3740,25,30,11500,450
+OPT-F,3500,20,30,5600,475

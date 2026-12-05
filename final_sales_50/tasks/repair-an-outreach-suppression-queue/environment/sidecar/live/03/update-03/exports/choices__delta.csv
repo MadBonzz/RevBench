@@ -1,0 +1,5 @@
+id,person,channel,choice,effective,edition,feed,posted_at
+A5,P01,email,yes,1300,3,SIGNED,2026-11-04T10:00:00Z
+A6,P01,phone,no,1300,3,SIGNED,2026-11-04T10:01:00Z
+A5,P01,email,yes,1300,3,SIGNED,2026-11-04T10:00:00Z
+A5,P01,email,yes,1301,3,PREVIEW,2026-11-04T13:59:00Z

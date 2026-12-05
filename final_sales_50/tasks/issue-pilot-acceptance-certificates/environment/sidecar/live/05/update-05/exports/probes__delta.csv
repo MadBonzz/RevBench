@@ -1,0 +1,5 @@
+id,unit,delay_ms,outcome,segment,edition,feed,posted_at
+T033,U03,400,void,live,5,PREVIEW,2026-11-06T13:59:00Z
+T034,U04,442,void,live,5,SIGNED,2026-11-06T10:01:00Z
+T033,U03,399,void,live,5,SIGNED,2026-11-06T10:00:00Z
+T033,U03,399,void,live,5,SIGNED,2026-11-06T10:00:00Z

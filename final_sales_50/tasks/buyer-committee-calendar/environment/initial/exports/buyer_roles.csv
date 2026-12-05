@@ -1,0 +1,10 @@
+person,version,seat,active
+P-49,1,EB,yes
+P-18,1,PROC,yes
+P-72,1,OPS,yes
+P-55,1,SEC,yes
+P-91,1,ENG,yes
+P-61,1,CHAMP,yes
+P-08,1,ALT,yes
+P-97,1,EB,yes
+P-97,2,CHAMP,no
