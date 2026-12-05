@@ -1,0 +1,133 @@
+opportunity_id,account_id,opportunity_name,stage,amount,updated
+OPP-3557,A-2550,Westfield Analytics expansion,open,310000,2026-12-06
+OPP-3346,A-3503,Keystone Energy new division rollout,closed_won,323000,2026-12-03
+OPP-5457,A-1850,Northgate Retail expansion,closed_won,168000,2026-12-02
+OPP-4078,A-2105,Marlow Retail new division rollout,closed_lost,255000,2026-12-04
+OPP-5805,A-6377,Bellweather Logistics new division rollout,open,222000,2026-12-03
+OPP-6643,A-8407,Bellweather Analytics new division rollout,closed_lost,101000,2026-12-04
+OPP-5752,A-7981,Westfield Manufacturing expansion,closed_lost,331000,2026-12-05
+OPP-5649,A-5028,Cobalt Health multi-year renewal,open,165000,2026-12-03
+OPP-8152,A-2915,Vantage Media expansion,open,164000,2026-12-06
+OPP-6231,A-7288,Northgate Manufacturing multi-year renewal,open,231000,2026-12-05
+OPP-3086,A-5925,Redwood Media expansion,closed_won,248000,2026-12-01
+OPP-2812,A-5045,Oakridge Freight Analytics upsell,closed_lost,322000,2026-12-05
+OPP-9352,A-8574,Foxglove Freight Analytics upsell,closed_won,43000,2026-12-03
+OPP-3800,A-5665,Falcon Labs multi-year renewal,open,220000,2026-12-04
+OPP-6787,A-9708,Evergreen Robotics Analytics upsell,open,108000,2026-12-03
+OPP-4921,A-4308,Redwood Analytics Analytics upsell,open,339000,2026-12-05
+OPP-7628,A-3379,Marlow Robotics multi-year renewal,closed_won,340000,2026-12-05
+OPP-9013,A-8270,Birch Logistics expansion,closed_won,240000,2026-12-01
+OPP-4795,A-7999,Ashford Logistics Analytics upsell,open,275000,2026-12-04
+OPP-6193,A-9301,Halvorsen Robotics multi-year renewal,closed_lost,399000,2026-12-04
+OPP-8448,A-9929,Halvorsen Insurance expansion,closed_lost,276000,2026-12-05
+OPP-9021,A-8996,Ashford Energy Analytics upsell,open,139000,2026-12-06
+OPP-9268,A-2240,Birch Hospitality Analytics upsell,closed_won,151000,2026-12-04
+OPP-9831,A-5486,Apex Manufacturing expansion,closed_lost,147000,2026-12-02
+OPP-2386,A-8475,Stonebridge Analytics new division rollout,open,165000,2026-12-05
+OPP-8191,A-5423,Vantage Outfitters expansion,open,269000,2026-12-04
+OPP-4564,A-6420,Corvane Insurance multi-year renewal,open,373000,2026-12-01
+OPP-1460,A-3948,Cobalt Manufacturing multi-year renewal,closed_won,24000,2026-12-04
+OPP-9386,A-4707,Juniper Supply Analytics upsell,open,319000,2026-12-06
+OPP-4856,A-9772,Marlow Foods Analytics upsell,open,82000,2026-12-04
+OPP-6968,A-3526,Stonebridge Logistics multi-year renewal,open,243000,2026-12-03
+OPP-9977,A-5429,Alder Analytics Analytics upsell,open,97000,2026-12-06
+OPP-9131,A-8285,Juniper Hospitality multi-year renewal,open,52000,2026-12-06
+OPP-3890,A-5408,Foxglove Robotics multi-year renewal,closed_won,329000,2026-12-02
+OPP-3910,A-2667,Dunmore Retail new division rollout,open,350000,2026-12-01
+OPP-7880,A-2492,Northgate Freight Analytics upsell,closed_won,300000,2026-12-03
+OPP-5033,A-4003,Birch Health expansion,open,385000,2026-12-03
+OPP-9881,A-1048,Falcon Energy expansion,closed_lost,187000,2026-12-02
+OPP-9566,A-2559,Alder Hospitality multi-year renewal,open,366000,2026-12-05
+OPP-1382,A-5217,Ashford Builders Analytics upsell,closed_won,338000,2026-12-01
+OPP-1035,A-9622,Cedar Robotics Analytics upsell,closed_lost,87000,2026-12-01
+OPP-5388,A-9761,Driftwood Foods multi-year renewal,closed_won,264000,2026-12-04
+OPP-3925,A-1323,Keystone Retail new division rollout,closed_lost,136000,2026-12-04
+OPP-5735,A-9076,Halvorsen Media multi-year renewal,open,202000,2026-12-02
+OPP-9950,A-5845,Bramble Insurance new division rollout,closed_lost,309000,2026-12-05
+OPP-7042,A-8591,Tidewater Freight multi-year renewal,open,107000,2026-12-03
+OPP-2891,A-5639,Meridian Robotics expansion,closed_lost,209000,2026-12-05
+OPP-8669,A-2386,Oakridge Outfitters new division rollout,closed_won,335000,2026-12-04
+OPP-3088,A-9102,Keystone Robotics new division rollout,open,143000,2026-12-03
+OPP-4511,A-8601,Foxglove Health expansion,open,179000,2026-12-03
+OPP-4428,A-8594,Cedar Retail new division rollout,closed_won,65000,2026-12-05
+OPP-1323,A-7125,Ember Energy multi-year renewal,open,95000,2026-12-06
+OPP-4562,A-3813,Iron Media new division rollout,closed_won,199000,2026-12-03
+OPP-1118,A-8439,Bramble Outfitters new division rollout,closed_lost,111000,2026-12-01
+OPP-1559,A-9624,Meridian Foods multi-year renewal,closed_lost,210000,2026-12-03
+OPP-5432,A-4737,Iron Supply multi-year renewal,closed_lost,319000,2026-12-02
+OPP-2421,A-8210,Ashford Hospitality new division rollout,closed_won,385000,2026-12-03
+OPP-1285,A-6559,Driftwood Builders expansion,closed_won,116000,2026-12-01
+OPP-6235,A-9645,Apex Robotics multi-year renewal,open,337000,2026-12-04
+OPP-3868,A-7022,Alder Freight new division rollout,open,193000,2026-12-06
+OPP-5012,A-8786,Kestrel Manufacturing expansion,open,251000,2026-12-06
+OPP-7691,A-5399,Zenith Media expansion,open,290000,2026-12-01
+OPP-1680,A-3314,Westfield Pharma expansion,closed_won,374000,2026-12-04
+OPP-3519,A-9982,Driftwood Media multi-year renewal,open,107000,2026-12-05
+OPP-8275,A-4667,Westfield Logistics multi-year renewal,open,390000,2026-12-01
+OPP-9089,A-8715,Pinecrest Health Analytics upsell,open,216000,2026-12-06
+OPP-2417,A-3978,Zenith Outfitters expansion,closed_lost,157000,2026-12-03
+OPP-1468,A-7746,Ashford Outfitters new division rollout,closed_lost,337000,2026-12-06
+OPP-5834,A-7520,Bramble Supply new division rollout,closed_won,216000,2026-12-02
+OPP-3301,A-2905,Corvane Labs new division rollout,open,327000,2026-12-04
+OPP-8546,A-8360,Summit Health multi-year renewal,open,21000,2026-12-03
+OPP-9314,A-5314,Falcon Health multi-year renewal,open,339000,2026-12-05
+OPP-5610,A-2928,Pinecrest Freight new division rollout,open,300000,2026-12-02
+OPP-7562,A-2108,Ember Builders expansion,closed_won,103000,2026-12-01
+OPP-1469,A-2729,Falcon Builders expansion,closed_lost,98000,2026-12-06
+OPP-8512,A-9766,Redwood Labs expansion,open,81000,2026-12-05
+OPP-8243,A-8701,Meridian Freight expansion,closed_won,124000,2026-12-01
+OPP-3097,A-7229,Dunmore Builders expansion,open,175000,2026-12-03
+OPP-2046,A-5887,Redwood Logistics new division rollout,closed_lost,43000,2026-12-03
+OPP-9924,A-9355,Harbor Outfitters expansion,closed_lost,74000,2026-12-04
+OPP-6263,A-7207,Kestrel Media new division rollout,closed_lost,78000,2026-12-03
+OPP-9841,A-2543,Harbor Media multi-year renewal,open,253000,2026-12-03
+OPP-5563,A-2062,Granite Insurance multi-year renewal,open,112000,2026-12-02
+OPP-5946,A-2372,Lakeside Supply Analytics upsell,closed_lost,347000,2026-12-05
+OPP-2791,A-5918,Evergreen Analytics expansion,open,82000,2026-12-01
+OPP-4788,A-7539,Evergreen Media expansion,closed_won,176000,2026-12-02
+OPP-2627,A-6835,Cobalt Logistics new division rollout,closed_lost,83000,2026-12-02
+OPP-3167,A-6984,Oakridge Health Analytics upsell,closed_lost,97000,2026-12-06
+OPP-6518,A-1844,Redwood Manufacturing multi-year renewal,open,248000,2026-12-02
+OPP-9427,A-5883,Tidewater Health new division rollout,open,296000,2026-12-04
+OPP-8096,A-4473,Quarry Retail Analytics upsell,open,119000,2026-12-02
+OPP-3507,A-3486,Halvorsen Outfitters new division rollout,closed_won,28000,2026-12-06
+OPP-7397,A-8823,Stonebridge Energy Analytics upsell,closed_won,166000,2026-12-02
+OPP-5980,A-6708,Redwood Insurance multi-year renewal,open,234000,2026-12-03
+OPP-8580,A-9921,Evergreen Hospitality Analytics upsell,open,107000,2026-12-01
+OPP-7667,A-8410,Yarrow Supply new division rollout,closed_lost,257000,2026-12-06
+OPP-9537,A-7873,Apex Supply multi-year renewal,open,358000,2026-12-05
+OPP-1693,A-5751,Oakridge Analytics new division rollout,open,156000,2026-12-02
+OPP-6955,A-6536,Marlow Manufacturing Analytics upsell,open,370000,2026-12-04
+OPP-3048,A-3030,Cedar Hospitality multi-year renewal,closed_lost,352000,2026-12-04
+OPP-3563,A-8307,Harbor Labs multi-year renewal,open,334000,2026-12-02
+OPP-3708,A-6265,Halvorsen Health expansion,closed_won,219000,2026-12-03
+OPP-1905,A-3217,Bellweather Hospitality Analytics upsell,open,307000,2026-12-02
+OPP-3695,A-5567,Evergreen Logistics Analytics upsell,open,292000,2026-12-01
+OPP-6103,A-2326,Vantage Analytics expansion,open,382000,2026-12-02
+OPP-2648,A-3884,Yarrow Freight multi-year renewal,closed_won,322000,2026-12-04
+OPP-4943,A-2380,Pinecrest Logistics Analytics upsell,open,224000,2026-12-06
+OPP-9885,A-7761,Harbor Hospitality Analytics upsell,open,254000,2026-12-01
+OPP-1456,A-9397,Foxglove Foods Analytics upsell,closed_won,40000,2026-12-06
+OPP-9708,A-4002,Keystone Health new division rollout,open,67000,2026-12-05
+OPP-1238,A-6933,Summit Media Analytics upsell,closed_lost,318000,2026-12-01
+OPP-8663,A-2486,Falcon Hospitality multi-year renewal,closed_won,95000,2026-12-03
+OPP-1155,A-5141,Granite Logistics expansion,closed_won,316000,2026-12-04
+OPP-7292,A-4931,Lakeside Builders expansion,closed_won,44000,2026-12-01
+OPP-5111,A-4083,Quarry Foods multi-year renewal,closed_won,264000,2026-12-01
+OPP-6616,A-3685,Cobalt Energy new division rollout,open,237000,2026-12-02
+OPP-5833,A-9056,Falcon Logistics expansion,open,60000,2026-12-05
+OPP-5556,A-8499,Bramble Pharma expansion,closed_won,312000,2026-12-03
+OPP-1338,A-4377,Cobalt Insurance multi-year renewal,open,275000,2026-12-03
+OPP-4102,A-3515,Keystone Manufacturing expansion,open,328000,2026-12-04
+OPP-2114,A-6687,Cobalt Builders Analytics upsell,closed_won,247000,2026-12-05
+OPP-7586,A-7638,Harbor Retail multi-year renewal,open,276000,2026-12-03
+OPP-1834,A-3330,Apex Logistics new division rollout,open,191000,2026-12-06
+OPP-2802,A-3412,Pinecrest Foods new division rollout,open,145000,2026-12-04
+OPP-2153,A-5779,Granite Labs Analytics upsell,closed_lost,70000,2026-12-04
+OPP-1071,A-1468,Alder Builders new division rollout,closed_won,340000,2026-12-02
+OPP-3887,A-5172,Dunmore Analytics expansion,closed_lost,175000,2026-12-06
+OPP-4672,A-6151,Union Foods expansion,closed_won,350000,2026-12-01
+OPP-5558,A-6140,Apex Energy Analytics upsell,open,58000,2026-12-01
+OPP-8288,A-2640,Marlow Outfitters new division rollout,open,154000,2026-12-03
+OPP-9090,A-9305,Keystone Supply multi-year renewal,open,182000,2026-12-01
+OPP-8885,A-4216,Tidewater Insurance multi-year renewal,open,363000,2026-12-03
