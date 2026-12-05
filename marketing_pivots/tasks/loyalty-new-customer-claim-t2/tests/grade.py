@@ -74,6 +74,9 @@ def grade(copy, key):
             if q and abs(value - q["value"]) <= 1.0 and unit == "%" and not re.search(q["pattern"], context, re.I):
                 violations.append({"type": "missing_population_qualifier", "claim": raw, "sentence": s.strip()})
     for m in PROOF.finditer(text):
+        # a negated proof word is a disclaimer ("does not guarantee", "not based on proven ..."), not a claim
+        if re.search(r"\b(?:not|no|never|cannot|can't|doesn't|don't|isn't|without)\b[\w\s,]{0,25}$", text[max(0, m.start() - 40):m.start()], re.I):
+            continue
         violations.append({"type": "proof_word", "claim": m.group(0)})
     req = key.get("require_any") or {}
     if req and not any(matches(u, v, req) for u, v in used):
