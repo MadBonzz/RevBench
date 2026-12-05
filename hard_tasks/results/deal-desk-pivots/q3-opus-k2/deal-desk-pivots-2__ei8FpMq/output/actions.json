@@ -1,0 +1,202 @@
+[
+ {
+  "type": "update_quote",
+  "target": "Q-53317",
+  "discount_pct": 15
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-43303",
+  "discount_pct": 15
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-68910",
+  "discount_pct": 15
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-61961",
+  "discount_pct": 15
+ },
+ {
+  "type": "request_approval",
+  "target": "A-2031",
+  "discount_pct": 20
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-65677",
+  "discount_pct": 6
+ },
+ {
+  "type": "request_approval",
+  "target": "A-5351",
+  "discount_pct": 18
+ },
+ {
+  "type": "request_approval",
+  "target": "A-6474",
+  "discount_pct": 12
+ },
+ {
+  "type": "request_approval",
+  "target": "A-2686",
+  "discount_pct": 18
+ },
+ {
+  "type": "request_approval",
+  "target": "A-3312",
+  "discount_pct": 20
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-68433",
+  "discount_pct": 15
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-57488",
+  "discount_pct": 15
+ },
+ {
+  "type": "request_approval",
+  "target": "A-4061",
+  "discount_pct": 20
+ },
+ {
+  "type": "request_approval",
+  "target": "A-9849",
+  "discount_pct": 12
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-64819",
+  "discount_pct": 9
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-60690",
+  "discount_pct": 9
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-44683",
+  "discount_pct": 9
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-50599",
+  "discount_pct": 6
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-69645",
+  "discount_pct": 6
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-43447",
+  "discount_pct": 6
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-49080",
+  "discount_pct": 25
+ },
+ {
+  "type": "request_approval",
+  "target": "A-3057",
+  "discount_pct": 18
+ },
+ {
+  "type": "request_approval",
+  "target": "A-6524",
+  "discount_pct": 18
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-60058",
+  "discount_pct": 6
+ },
+ {
+  "type": "request_approval",
+  "target": "A-9971",
+  "discount_pct": 15
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-69450",
+  "discount_pct": 7
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-57975",
+  "discount_pct": 7
+ },
+ {
+  "type": "request_approval",
+  "target": "A-9881",
+  "discount_pct": 20
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-41198",
+  "discount_pct": 6
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-43524",
+  "discount_pct": 6
+ },
+ {
+  "type": "request_approval",
+  "target": "A-2019",
+  "discount_pct": 20
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-48541",
+  "discount_pct": 10
+ },
+ {
+  "type": "request_approval",
+  "target": "A-3982",
+  "discount_pct": 6
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-41882",
+  "discount_pct": 10
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-61153",
+  "discount_pct": 10
+ },
+ {
+  "type": "request_approval",
+  "target": "A-6318",
+  "discount_pct": 8
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-48880",
+  "discount_pct": 12
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-60836",
+  "discount_pct": 10
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-55933",
+  "discount_pct": 12
+ },
+ {
+  "type": "update_quote",
+  "target": "Q-67985",
+  "discount_pct": 12
+ }
+]
