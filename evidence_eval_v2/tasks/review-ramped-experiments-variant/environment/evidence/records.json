@@ -92,7 +92,7 @@
           },
           "treatment": {
             "users": 5000,
-            "conversions": 262
+            "conversions": 300
           }
         },
         {
@@ -104,7 +104,7 @@
           },
           "treatment": {
             "users": 2200,
-            "conversions": 88
+            "conversions": 100
           }
         }
       ]
@@ -158,9 +158,9 @@
       {
         "experiment": "exp-trust-badge",
         "control_rate": 0.0377,
-        "treatment_rate": 0.0486,
-        "relative_lift": "+29.0%",
-        "p_value": 0.0002,
+        "treatment_rate": 0.0556,
+        "relative_lift": "+47.4%",
+        "p_value": 3.1e-09,
         "recommendation": "ship"
       },
       {

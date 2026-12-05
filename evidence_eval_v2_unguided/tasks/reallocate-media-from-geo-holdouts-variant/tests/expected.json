@@ -1,7 +1,8 @@
 {
   "accept": {
     "connected-tv": [
-      "increase_budget"
+      "increase_budget",
+      "rerun_holdout"
     ],
     "nonbrand-search": [
       "increase_budget",
