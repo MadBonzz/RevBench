@@ -9,6 +9,7 @@ results folder (actions.json, verifier details.json, result.json, trajectory.jso
 diagnostic graders on each trial. Everything is embedded in one HTML file; open it directly or serve it.
 Standard library only.
 """
+import base64
 import argparse, importlib.util, json, re
 from collections import defaultdict
 from pathlib import Path
@@ -122,6 +123,8 @@ def main():
     data = {"tasks": tdata, "trials": trials, "errors": A.ERRORS,
             "results_dir": str(Path(a.results).resolve().relative_to(ROOT)) if Path(a.results).resolve().is_relative_to(ROOT) else a.results}
     html = (HERE / "dashboard_template.html").read_text()
+    cover = base64.b64encode((HERE / "dashboard-cover.jpg").read_bytes()).decode("ascii")
+    html = html.replace("__COVER_JPEG__", cover)
     payload = json.dumps(data, ensure_ascii=False, default=list).replace("</", "<\\/")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
