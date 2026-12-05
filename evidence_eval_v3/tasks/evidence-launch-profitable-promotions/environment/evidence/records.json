@@ -6,7 +6,7 @@
       "owner": "ecom-growth",
       "planned_treatment_share": 0.5,
       "margin_per_order_usd": 30,
-      "offer_cost_per_treatment_order_usd": 7,
+      "offer_cost_per_treatment_order_usd": 2,
       "control": {
         "visitors": 20000,
         "orders": 800
