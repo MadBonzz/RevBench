@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RevPivot Bench</title>
+<title>Deal-desk eval dashboard</title>
 <style>
 :root{
-  --page:#800020;--page-ink:#fff7f9;--bg:#f7f7f5;--panel:#ffffff;--ink:#1d1d1b;--muted:#6b6b66;--line:#e4e3de;--soft:#f0efea;
+  --bg:#f7f7f5;--panel:#ffffff;--ink:#1d1d1b;--muted:#6b6b66;--line:#e4e3de;--soft:#f0efea;
   --accent:#3b5bdb;--good:#2f9e44;--good-bg:#e6f4ea;--bad:#c92a2a;--bad-bg:#fbe9e9;--warn:#b7791f;--warn-bg:#fdf3e1;
   --idle:#a8a8a2;--idle-bg:#efefec;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --page:#500019;--bg:#151513;--panel:#1e1e1c;--ink:#ececE8;--muted:#9a9a93;--line:#33332f;--soft:#262623;
+  --bg:#151513;--panel:#1e1e1c;--ink:#ececE8;--muted:#9a9a93;--line:#33332f;--soft:#262623;
   --accent:#7d97f5;--good:#5fc77a;--good-bg:#1d3324;--bad:#f07070;--bad-bg:#3a1f1f;--warn:#e0a948;--warn-bg:#3a2e17;
   --idle:#6d6d67;--idle-bg:#2a2a27;}}
 :root[data-theme="dark"]{
-  --page:#500019;--bg:#151513;--panel:#1e1e1c;--ink:#ececE8;--muted:#9a9a93;--line:#33332f;--soft:#262623;
+  --bg:#151513;--panel:#1e1e1c;--ink:#ececE8;--muted:#9a9a93;--line:#33332f;--soft:#262623;
   --accent:#7d97f5;--good:#5fc77a;--good-bg:#1d3324;--bad:#f07070;--bad-bg:#3a1f1f;--warn:#e0a948;--warn-bg:#3a2e17;
   --idle:#6d6d67;--idle-bg:#2a2a27;}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
 header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
 .bar{max-width:1240px;margin:0 auto;padding:12px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .bar h1{font-size:16px;margin:0;font-weight:650}
@@ -28,9 +28,6 @@ nav{display:flex;gap:4px;margin-left:auto}
 nav button{border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:6px;font:inherit;cursor:pointer}
 nav button.on{background:var(--soft);color:var(--ink);font-weight:600}
 main{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
-main{color:var(--page-ink)}
-main :is(.panel,pre,select,details){color:var(--ink)}
-main .note,main .filters>.muted{color:var(--page-ink)}
 h2{font-size:15px;margin:28px 0 10px;font-weight:650}
 h2:first-child{margin-top:0}
 h3{font-size:13px;margin:18px 0 8px;font-weight:650}
@@ -89,7 +86,7 @@ select,input{font:inherit;padding:5px 8px;border:1px solid var(--line);border-ra
 </head>
 <body>
 <header><div class="bar">
-  <div><h1>RevPivot Bench</h1><div class="sub" id="sub"></div></div>
+  <div><h1>Deal-desk eval dashboard</h1><div class="sub" id="sub"></div></div>
   <nav id="nav"></nav>
 </div></header>
 <main id="main"></main>
