@@ -1,0 +1,6 @@
+{
+  "waived_mandatory": [
+    "CL-78"
+  ],
+  "mandatory_blockers": []
+}

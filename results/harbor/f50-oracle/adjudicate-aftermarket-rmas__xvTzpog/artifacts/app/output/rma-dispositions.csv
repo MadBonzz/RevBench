@@ -1,0 +1,12 @@
+action,serial,ticket
+repair,SN1,CT10
+repair,SN3,CT9
+exchange,SN0,CT0
+exchange,SN6,CT6
+link-prior,SN1,CT1
+repair,SN7,CT7
+paid-service,SN2,CT2
+exchange,SN8,CT8
+link-prior,SN3,CT3
+verify-title,SN4,CT4
+repair,SN5,CT5

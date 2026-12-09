@@ -1,0 +1,10 @@
+pool,action,position,ticket_uid
+north,dispatch,1,05-02847
+north,dispatch,2,05-02525
+north,dispatch,3,05-02357
+north,dispatch,4,05-02539
+north,dispatch,5,05-02623
+south,dispatch,1,05-02476
+south,dispatch,2,05-02350
+south,dispatch,3,05-02714
+south,recovery,1,05-02462

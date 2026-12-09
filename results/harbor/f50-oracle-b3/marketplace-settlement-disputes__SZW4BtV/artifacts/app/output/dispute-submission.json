@@ -1,0 +1,29 @@
+{
+  "disputes": [
+    {
+      "entity": "A17",
+      "batch_uid": "07-02693",
+      "claim_usd": 512
+    },
+    {
+      "entity": "D44",
+      "batch_uid": "07-02350",
+      "claim_usd": 40
+    },
+    {
+      "entity": "F09",
+      "batch_uid": "07-02371",
+      "claim_usd": 675
+    },
+    {
+      "entity": "J61",
+      "batch_uid": "07-02476",
+      "claim_usd": 419
+    }
+  ],
+  "reserve_escalations": [
+    "D44",
+    "F09",
+    "J61"
+  ]
+}

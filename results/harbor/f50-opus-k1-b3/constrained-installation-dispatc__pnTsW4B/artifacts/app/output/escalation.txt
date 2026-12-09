@@ -1,0 +1,3 @@
+First capacity-displaced contract (south pool, SLA day 34, 28 hours, insufficient remaining crew hours).
+first_capacity_displacement: "05-02462"
+displaced_fee_usd: 3700

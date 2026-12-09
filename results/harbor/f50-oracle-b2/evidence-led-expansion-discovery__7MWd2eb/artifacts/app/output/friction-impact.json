@@ -1,0 +1,8 @@
+{
+  "signed_signal_units": {
+    "Atlas": -21,
+    "Relay": -23,
+    "Quartz": -31
+  },
+  "recommendation": "no-outreach"
+}

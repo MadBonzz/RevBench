@@ -1,0 +1,8 @@
+{
+  "paired_increment_cents": {
+    "S-215": 5199,
+    "S-243": 5199,
+    "S-278": -5199
+  },
+  "median_increment_cents": 5199
+}

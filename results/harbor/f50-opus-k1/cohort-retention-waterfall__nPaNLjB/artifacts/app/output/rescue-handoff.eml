@@ -1,0 +1,6 @@
+Subject: Customer-success rescue handoff
+
+Rescue account selected from the starting cohort by largest parent-level MRR loss.
+
+parent: "Lakefleet"
+loss_mrr_usd: 500

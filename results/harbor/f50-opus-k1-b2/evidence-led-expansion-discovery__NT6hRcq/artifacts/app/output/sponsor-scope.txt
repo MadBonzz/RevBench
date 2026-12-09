@@ -1,0 +1,2 @@
+F09_discovery_family: "Relay"
+F09_potential_usd: 1575

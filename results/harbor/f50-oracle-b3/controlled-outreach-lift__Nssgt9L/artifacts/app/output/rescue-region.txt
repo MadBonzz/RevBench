@@ -1,0 +1,2 @@
+territory: A17
+effect_bp: -612

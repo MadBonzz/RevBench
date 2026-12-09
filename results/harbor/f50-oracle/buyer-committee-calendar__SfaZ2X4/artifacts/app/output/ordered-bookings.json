@@ -1,0 +1,8 @@
+{
+  "meeting_slots": {
+    "technical": "MT-02",
+    "commercial": "MT-06",
+    "handoff": "MT-12"
+  },
+  "completion_hour": 12
+}

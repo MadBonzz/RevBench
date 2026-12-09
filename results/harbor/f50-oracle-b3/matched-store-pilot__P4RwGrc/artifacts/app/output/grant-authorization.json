@@ -1,0 +1,8 @@
+{
+  "approved_pairs": [
+    "S-215+S-222",
+    "S-243+S-250",
+    "S-271+S-278"
+  ],
+  "aggregate_gap_cents": 5286
+}
